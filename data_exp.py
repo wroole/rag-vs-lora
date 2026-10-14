@@ -12,12 +12,13 @@ import numpy as np
 from urllib.request import urlretrieve
 urlretrieve("https://raw.githubusercontent.com/hotpotqa/hotpot/master/hotpot_evaluate_v1.py", "hotpot_evaluate_v1.py")
 from hotpot_evaluate_v1 import normalize_answer, exact_match_score, f1_score
+import os
 
 
 # In[ ]:
 
 
-client = Client(host="http://localhost:11434")
+client = Client(host=os.environ.get("OLLAMA_HOST", "http://localhost:11434"))
 models = ["gemma3:27b", "qwen3.8:27b"]
 embed_model = "nomic-embed-text:v1.5"
 result_dir = Path("results_server/")
