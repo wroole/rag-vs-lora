@@ -18,7 +18,7 @@ from hotpot_evaluate_v1 import normalize_answer, exact_match_score, f1_score
 
 
 client = Client(host="http://localhost:11434")
-models = ["gemma3:27b", "qwen3.5:27b"]
+models = ["gemma3:27b", "qwen3.8:27b"]
 embed_model = "nomic-embed-text:v1.5"
 result_dir = Path("results_server/")
 result_dir.mkdir(parents=True, exist_ok=True)
