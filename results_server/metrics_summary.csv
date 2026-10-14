@@ -1,0 +1,3 @@
+﻿model,em_without_rag,em_with_rag,f1_without_rag,f1_with_rag,unknown_without_rag,unknown_with_rag,questions
+gemma3:27b,30.0,50.0,35.8,61.08,9.0,17.0,100
+qwen3.8:27b,22.0,51.0,32.1,62.23,18.0,21.0,100
