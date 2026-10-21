@@ -8,3 +8,5 @@ ujson
 transformers
 peft
 trl
+bitsandbytes
+accelerate
