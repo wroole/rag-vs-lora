@@ -1,3 +1,9 @@
 __pycache__/
 .venv/
+.venv-gguf/
 hotpot_evaluate_v1.py
+llama.ccp/
+models_and_adapters/
+*(4B)*.ipynb
+LoRa_adapters/
+TODO.md

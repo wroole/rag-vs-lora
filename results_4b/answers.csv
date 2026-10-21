@@ -1,0 +1,802 @@
+id,model,variant,use_rag,question,correct_answer,prediction
+5a8b57f25542995d1e6f1371,gemma3-4b,base,without_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,Yes.
+5a8c7595554299585d9e36b6,gemma3-4b,base,without_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,Secretary of State
+5a85ea095542994775f606a8,gemma3-4b,base,without_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,Mistborn
+5adbf0a255429947ff17385a,gemma3-4b,base,without_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,Yes.
+5a8e3ea95542995a26add48d,gemma3-4b,base,without_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",New York
+5abd94525542992ac4f382d2,gemma3-4b,base,without_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,SM Entertainment
+5a85b2d95542997b5ce40028,gemma3-4b,base,without_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,John Brockman
+5a87ab905542996e4f3088c1,gemma3-4b,base,without_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated","1,800"
+5a7bbb64554299042af8f7cc,gemma3-4b,base,without_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Annie Morton
+5a8db19d5542994ba4e3dd00,gemma3-4b,base,without_rag,Are Local H and For Against both from the United States?,yes,Yes
+5a7166395542994082a3e814,gemma3-4b,base,without_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,“Rock Chalk”
+5a877e5d5542993e715abf7d,gemma3-4b,base,without_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,Michael Dougherty
+5ab3b0bf5542992ade7c6e39,gemma3-4b,base,without_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,1993
+5ab56e32554299637185c594,gemma3-4b,base,without_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,Yes.
+5ab6d09255429954757d337d,gemma3-4b,base,without_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,Sir Alex Ferguson
+5a75e05c55429976ec32bc5f,gemma3-4b,base,without_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",unknown
+5ab3e45655429976abd1bcd4,gemma3-4b,base,without_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,America East
+5ab29c24554299449642c932,gemma3-4b,base,without_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,Yes.
+5ae0d4c9554299603e418468,gemma3-4b,base,without_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,Ronald Reagan
+5a8133725542995ce29dcbdb,gemma3-4b,base,without_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Robert Erskine Childers
+5ae7a8175542993210983ed8,gemma3-4b,base,without_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,Sergio Perez
+5ae6050f55429929b0807a5e,gemma3-4b,base,without_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,Sonic
+5adddccd5542997dc7907069,gemma3-4b,base,without_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,Mac OS
+5ae2070a5542994d89d5b313,gemma3-4b,base,without_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,Badly Drawn Boy
+5ae22b8d554299234fd0440f,gemma3-4b,base,without_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,Yes.
+5a722b8655429971e9dc9329,gemma3-4b,base,without_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,Lizzo
+5adf37a95542995ec70e8f97,gemma3-4b,base,without_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,1931
+5abd259d55429924427fcf1a,gemma3-4b,base,without_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,Yes.
+5a828c8355429966c78a6a50,gemma3-4b,base,without_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,Yes.
+5a8a3e745542996c9b8d5e70,gemma3-4b,base,without_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,The Black Hills
+5ac23ff0554299636651994d,gemma3-4b,base,without_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,1988
+5ae4a3265542995ad6573de5,gemma3-4b,base,without_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma",Japan
+5ae0361155429925eb1afc2c,gemma3-4b,base,without_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,"L'Oiseau Blanc was flown by several pilots, including René Fonvielle, Jean-Gaston Billy, and André Bauche."
+5abc0a5d5542993f40c73c64,gemma3-4b,base,without_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,Yes.
+5a7cc50e554299452d57ba3e,gemma3-4b,base,without_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,Letters to Cleo
+5abf63f15542997ec76fd3ea,gemma3-4b,base,without_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,1922
+5a8ef2a75542995a26add583,gemma3-4b,base,without_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,1992
+5a80721b554299485f5985ef,gemma3-4b,base,without_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,World War II
+5ab51dae5542991779162d82,gemma3-4b,base,without_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,no
+5a7571135542992d0ec05f98,gemma3-4b,base,without_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,Boston
+5a7a0e1e5542990783324e1a,gemma3-4b,base,without_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,Manchester Terrier
+5a74106b55429979e288289e,gemma3-4b,base,without_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,unknown
+5a79311755429970f5fffe67,gemma3-4b,base,without_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,1989
+5ab2d3df554299194fa9352c,gemma3-4b,base,without_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,Ethiopia’s independence.
+5a760ab65542994ccc918697,gemma3-4b,base,without_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,Lyndon B. Johnson
+5a7d54165542995f4f402256,gemma3-4b,base,without_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,North Sea
+5ab859a955429934fafe6d7b,gemma3-4b,base,without_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,Phoebe Bridgers
+5add61d65542995b365fab21,gemma3-4b,base,without_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,Yes.
+5a8e068b5542995085b37384,gemma3-4b,base,without_rag,Are Ferocactus and Silene both types of plant?,yes,Yes.
+5abbf698554299114383a0b5,gemma3-4b,base,without_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,Whirlybird
+5a8e1027554299653c1aa15f,gemma3-4b,base,without_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,Unknown.
+5ab84bf555429916710eb01f,gemma3-4b,base,without_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462",Carrefour
+5a77724455429972597f153e,gemma3-4b,base,without_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,Indianapolis
+5a87c13f5542996e4f30890c,gemma3-4b,base,without_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,Florence
+5ab96ab755429970cfb8eacd,gemma3-4b,base,without_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh",Greg Kurstin
+5a8a43eb5542996c9b8d5e82,gemma3-4b,base,without_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",Melbourne
+5ae73acb5542991e8301cc07,gemma3-4b,base,without_rag,D1NZ is a series based on what oversteering technique?,Drifting,Roast battle
+5a7320565542991f9a20c61d,gemma3-4b,base,without_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,Jerry Glanville
+5ae32e125542991a06ce9946,gemma3-4b,base,without_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",Unknown.
+5adc53f75542996e6852530a,gemma3-4b,base,without_rag,Are both Cypress and Ajuga genera?,no,Yes.
+5a8b20335542996c9b8d5fb3,gemma3-4b,base,without_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,Dell Curry
+5a85fb085542994775f606de,gemma3-4b,base,without_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,unknown
+5a7be2595542997c3ec972ac,gemma3-4b,base,without_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,Emma Bull
+5a77152355429966f1a36c2e,gemma3-4b,base,without_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,Roud Folk Song Index 466
+5a8f4c8d554299458435d5a3,gemma3-4b,base,without_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,Two
+5a80840f554299485f59863b,gemma3-4b,base,without_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,Teen Wolf
+5a8361b65542992ef85e22a0,gemma3-4b,base,without_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,yes
+5ae7ba7a5542993210983f12,gemma3-4b,base,without_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,Usher
+5ac2acff55429921a00ab02b,gemma3-4b,base,without_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,unknown
+5aba7cfe554299232ef4a2fd,gemma3-4b,base,without_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,Carabao
+5ae5aba0554299546bf82f17,gemma3-4b,base,without_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Raven
+5ae1f4cb554299234fd0436d,gemma3-4b,base,without_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants",unknown
+5ae7e1fc55429952e35ea9cc,gemma3-4b,base,without_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,Orange
+5ae37c765542992f92d822d4,gemma3-4b,base,without_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Romeo & Juliet
+5ae33c4d5542992f92d82262,gemma3-4b,base,without_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Bill Clinton
+5a77cb335542997042120b3a,gemma3-4b,base,without_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,Felicity Gilmore
+5a8979f4554299669944a52e,gemma3-4b,base,without_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,unknown
+5a713ea95542994082a3e6e4,gemma3-4b,base,without_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,Maya
+5a78bd9b554299078472774a,gemma3-4b,base,without_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,British
+5a7625e8554299109176e66a,gemma3-4b,base,without_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,1867
+5ae2dd2055429928c423950d,gemma3-4b,base,without_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,Orleans
+5abdf12255429976d4830a2f,gemma3-4b,base,without_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,Bob Seger
+5a88658955429938390d3f47,gemma3-4b,base,without_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,Selective service
+5a86ebac55429960ec39b6d6,gemma3-4b,base,without_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.","Mars, Inc."
+5aba5d2e55429901930fa799,gemma3-4b,base,without_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,Donna Rice
+5ae5736e5542990ba0bbb2b3,gemma3-4b,base,without_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949","June 2, 1947"
+5ae005b555429942ec259bec,gemma3-4b,base,without_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,1885
+5a7759fc5542993569682d60,gemma3-4b,base,without_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain","Tenerife and La Gomera, Canary Islands."
+5a835478554299123d8c20ed,gemma3-4b,base,without_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,Unknown.
+5aba749055429901930fa7d8,gemma3-4b,base,without_rag,What occupation do Chris Menges and Aram Avakian share?,director,Software engineers
+5abfb3425542990832d3a1c0,gemma3-4b,base,without_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,The Information.
+5ac3165c5542995ef918c10a,gemma3-4b,base,without_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,Ben Affleck
+5ae53b545542990ba0bbb23c,gemma3-4b,base,without_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,unknown
+5ae224da554299234fd043ee,gemma3-4b,base,without_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,Yes
+5ae2b770554299495565db0f,gemma3-4b,base,without_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,November
+5a80b3a9554299485f5986cc,gemma3-4b,base,without_rag,Tysons Galleria is located in what county?,Fairfax County,Fairfax
+5a8e0a005542995085b373a1,gemma3-4b,base,without_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,unknown
+5ac1b8ee5542994d76dccedc,gemma3-4b,base,without_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,gemma3-4b,base,without_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,unknown
+5a84c4135542994c784dda31,gemma3-4b,base,without_rag,Are Yingkou and Fuding the same level of city?,no,no
+5a8b57f25542995d1e6f1371,gemma3-4b,base,with_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,yes
+5a8c7595554299585d9e36b6,gemma3-4b,base,with_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,United States ambassador to Ghana and to Czechoslovakia
+5a85ea095542994775f606a8,gemma3-4b,base,with_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,unknown
+5adbf0a255429947ff17385a,gemma3-4b,base,with_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,no
+5a8e3ea95542995a26add48d,gemma3-4b,base,with_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",unknown
+5abd94525542992ac4f382d2,gemma3-4b,base,with_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,YG Entertainment
+5a85b2d95542997b5ce40028,gemma3-4b,base,with_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,Eenasul Fateh
+5a87ab905542996e4f3088c1,gemma3-4b,base,with_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated","4,000"
+5a7bbb64554299042af8f7cc,gemma3-4b,base,with_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Annie Morton
+5a8db19d5542994ba4e3dd00,gemma3-4b,base,with_rag,Are Local H and For Against both from the United States?,yes,Yes
+5a7166395542994082a3e814,gemma3-4b,base,with_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,Kansas Song
+5a877e5d5542993e715abf7d,gemma3-4b,base,with_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,David Weissman
+5ab3b0bf5542992ade7c6e39,gemma3-4b,base,with_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,unknown
+5ab56e32554299637185c594,gemma3-4b,base,with_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,Yes
+5ab6d09255429954757d337d,gemma3-4b,base,with_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,unknown
+5a75e05c55429976ec32bc5f,gemma3-4b,base,with_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",unknown
+5ab3e45655429976abd1bcd4,gemma3-4b,base,with_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,ECAC Hockey
+5ab29c24554299449642c932,gemma3-4b,base,with_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,yes
+5ae0d4c9554299603e418468,gemma3-4b,base,with_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,Nixon
+5a8133725542995ce29dcbdb,gemma3-4b,base,with_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Robert Erskine Childers
+5ae7a8175542993210983ed8,gemma3-4b,base,with_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,Pedro Rodríguez
+5ae6050f55429929b0807a5e,gemma3-4b,base,with_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,Jim Cummings
+5adddccd5542997dc7907069,gemma3-4b,base,with_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,Front Row
+5ae2070a5542994d89d5b313,gemma3-4b,base,with_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,Wolf Alice
+5ae22b8d554299234fd0440f,gemma3-4b,base,with_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,The IFFHS World's Best Goalkeeper
+5a722b8655429971e9dc9329,gemma3-4b,base,with_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,Lee Hazlewood
+5adf37a95542995ec70e8f97,gemma3-4b,base,with_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,unknown
+5abd259d55429924427fcf1a,gemma3-4b,base,with_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,yes
+5a828c8355429966c78a6a50,gemma3-4b,base,with_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,Yes
+5a8a3e745542996c9b8d5e70,gemma3-4b,base,with_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,Crusaders of Khazan
+5ac23ff0554299636651994d,gemma3-4b,base,with_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,2000
+5ae4a3265542995ad6573de5,gemma3-4b,base,with_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma",Japan
+5ae0361155429925eb1afc2c,gemma3-4b,base,with_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,Charles Nungesser
+5abc0a5d5542993f40c73c64,gemma3-4b,base,with_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,no
+5a7cc50e554299452d57ba3e,gemma3-4b,base,with_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,Letters to Cleo
+5abf63f15542997ec76fd3ea,gemma3-4b,base,with_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,1923
+5a8ef2a75542995a26add583,gemma3-4b,base,with_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,Carlo Rovelli
+5a80721b554299485f5985ef,gemma3-4b,base,with_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,World War I and World War II
+5ab51dae5542991779162d82,gemma3-4b,base,with_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,no
+5a7571135542992d0ec05f98,gemma3-4b,base,with_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,New York City
+5a7a0e1e5542990783324e1a,gemma3-4b,base,with_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,Scotch Collie
+5a74106b55429979e288289e,gemma3-4b,base,with_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,Mumbai
+5a79311755429970f5fffe67,gemma3-4b,base,with_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,unknown
+5ab2d3df554299194fa9352c,gemma3-4b,base,with_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,Ethiopian sovereignty
+5a760ab65542994ccc918697,gemma3-4b,base,with_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,Nelson Rockefeller
+5a7d54165542995f4f402256,gemma3-4b,base,with_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,Dirleton Castle
+5ab859a955429934fafe6d7b,gemma3-4b,base,with_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,Phil Spector
+5add61d65542995b365fab21,gemma3-4b,base,with_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,unknown
+5a8e068b5542995085b37384,gemma3-4b,base,with_rag,Are Ferocactus and Silene both types of plant?,yes,yes
+5abbf698554299114383a0b5,gemma3-4b,base,with_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,English Electric Canberra
+5a8e1027554299653c1aa15f,gemma3-4b,base,with_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,"2014, Pac-12"
+5ab84bf555429916710eb01f,gemma3-4b,base,with_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462","1,462"
+5a77724455429972597f153e,gemma3-4b,base,with_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,unknown
+5a87c13f5542996e4f30890c,gemma3-4b,base,with_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,Rome
+5ab96ab755429970cfb8eacd,gemma3-4b,base,with_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh","Max Martin, Savan Kotecha, and Ilya Salmanzadeh"
+5a8a43eb5542996c9b8d5e82,gemma3-4b,base,with_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",Marion
+5ae73acb5542991e8301cc07,gemma3-4b,base,with_rag,D1NZ is a series based on what oversteering technique?,Drifting,Drifting
+5a7320565542991f9a20c61d,gemma3-4b,base,with_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,Keith Bostic
+5ae32e125542991a06ce9946,gemma3-4b,base,with_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",unknown
+5adc53f75542996e6852530a,gemma3-4b,base,with_rag,Are both Cypress and Ajuga genera?,no,yes
+5a8b20335542996c9b8d5fb3,gemma3-4b,base,with_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,Muggsy Bogues
+5a85fb085542994775f606de,gemma3-4b,base,with_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,Steven Spielberg
+5a7be2595542997c3ec972ac,gemma3-4b,base,with_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,Virginia Woolf
+5a77152355429966f1a36c2e,gemma3-4b,base,with_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,unknown
+5a8f4c8d554299458435d5a3,gemma3-4b,base,with_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,70
+5a80840f554299485f59863b,gemma3-4b,base,with_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,Charmed
+5a8361b65542992ef85e22a0,gemma3-4b,base,with_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,IBF
+5ae7ba7a5542993210983f12,gemma3-4b,base,with_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,Usher
+5ac2acff55429921a00ab02b,gemma3-4b,base,with_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,unknown
+5aba7cfe554299232ef4a2fd,gemma3-4b,base,with_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,Carabao Cup
+5ae5aba0554299546bf82f17,gemma3-4b,base,with_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Teen Titans
+5ae1f4cb554299234fd0436d,gemma3-4b,base,with_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants",unknown
+5ae7e1fc55429952e35ea9cc,gemma3-4b,base,with_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,Orange
+5ae37c765542992f92d822d4,gemma3-4b,base,with_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Tromeo and Juliet
+5ae33c4d5542992f92d82262,gemma3-4b,base,with_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Bill Clinton
+5a77cb335542997042120b3a,gemma3-4b,base,with_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,John John Florence
+5a8979f4554299669944a52e,gemma3-4b,base,with_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,unknown
+5a713ea95542994082a3e6e4,gemma3-4b,base,with_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,Ais
+5a78bd9b554299078472774a,gemma3-4b,base,with_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,British
+5a7625e8554299109176e66a,gemma3-4b,base,with_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,1865
+5ae2dd2055429928c423950d,gemma3-4b,base,with_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,unknown
+5abdf12255429976d4830a2f,gemma3-4b,base,with_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,Bob Seger
+5a88658955429938390d3f47,gemma3-4b,base,with_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,only men
+5a86ebac55429960ec39b6d6,gemma3-4b,base,with_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.",Mondelez International
+5aba5d2e55429901930fa799,gemma3-4b,base,with_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,Monica Lewinsky
+5ae5736e5542990ba0bbb2b3,gemma3-4b,base,with_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949","April 1, 1949"
+5ae005b555429942ec259bec,gemma3-4b,base,with_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,2002
+5a7759fc5542993569682d60,gemma3-4b,base,with_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain","Tenerife (Canary Islands, Spain) and La Gomera (Canary Islands, Spain)."
+5a835478554299123d8c20ed,gemma3-4b,base,with_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,250 million
+5aba749055429901930fa7d8,gemma3-4b,base,with_rag,What occupation do Chris Menges and Aram Avakian share?,director,Film director
+5abfb3425542990832d3a1c0,gemma3-4b,base,with_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,The Conversation
+5ac3165c5542995ef918c10a,gemma3-4b,base,with_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,John Waters
+5ae53b545542990ba0bbb23c,gemma3-4b,base,with_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,Las Vegas
+5ae224da554299234fd043ee,gemma3-4b,base,with_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,yes
+5ae2b770554299495565db0f,gemma3-4b,base,with_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,March and April
+5a80b3a9554299485f5986cc,gemma3-4b,base,with_rag,Tysons Galleria is located in what county?,Fairfax County,Virginia
+5a8e0a005542995085b373a1,gemma3-4b,base,with_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,IT products and services
+5ac1b8ee5542994d76dccedc,gemma3-4b,base,with_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,gemma3-4b,base,with_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,Beijing
+5a84c4135542994c784dda31,gemma3-4b,base,with_rag,Are Yingkou and Fuding the same level of city?,no,no
+5a8b57f25542995d1e6f1371,gemma3-4b,lora,without_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,yes
+5a8c7595554299585d9e36b6,gemma3-4b,lora,without_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,Secretary of State
+5a85ea095542994775f606a8,gemma3-4b,lora,without_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,Mistborn
+5adbf0a255429947ff17385a,gemma3-4b,lora,without_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,yes
+5a8e3ea95542995a26add48d,gemma3-4b,lora,without_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",New York City
+5abd94525542992ac4f382d2,gemma3-4b,lora,without_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,SM Entertainment
+5a85b2d95542997b5ce40028,gemma3-4b,lora,without_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,John Brockman
+5a87ab905542996e4f3088c1,gemma3-4b,lora,without_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated","1,800"
+5a7bbb64554299042af8f7cc,gemma3-4b,lora,without_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Annie Morton
+5a8db19d5542994ba4e3dd00,gemma3-4b,lora,without_rag,Are Local H and For Against both from the United States?,yes,yes
+5a7166395542994082a3e814,gemma3-4b,lora,without_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,“Rock Chalk”
+5a877e5d5542993e715abf7d,gemma3-4b,lora,without_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,Michael Dougherty
+5ab3b0bf5542992ade7c6e39,gemma3-4b,lora,without_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,1991
+5ab56e32554299637185c594,gemma3-4b,lora,without_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,yes
+5ab6d09255429954757d337d,gemma3-4b,lora,without_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,Sir Alex Ferguson
+5a75e05c55429976ec32bc5f,gemma3-4b,lora,without_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",unknown
+5ab3e45655429976abd1bcd4,gemma3-4b,lora,without_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,America East Conference
+5ab29c24554299449642c932,gemma3-4b,lora,without_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,yes
+5ae0d4c9554299603e418468,gemma3-4b,lora,without_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,Ronald Reagan
+5a8133725542995ce29dcbdb,gemma3-4b,lora,without_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Robert Erskine Childers
+5ae7a8175542993210983ed8,gemma3-4b,lora,without_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,Sergio Perez
+5ae6050f55429929b0807a5e,gemma3-4b,lora,without_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,Sonic the Hedgehog
+5adddccd5542997dc7907069,gemma3-4b,lora,without_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,Mac OS
+5ae2070a5542994d89d5b313,gemma3-4b,lora,without_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,Badly Drawn Boy
+5ae22b8d554299234fd0440f,gemma3-4b,lora,without_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,IFFHS Golden Save Award
+5a722b8655429971e9dc9329,gemma3-4b,lora,without_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,Lizzo
+5adf37a95542995ec70e8f97,gemma3-4b,lora,without_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,1931
+5abd259d55429924427fcf1a,gemma3-4b,lora,without_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,yes
+5a828c8355429966c78a6a50,gemma3-4b,lora,without_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,yes
+5a8a3e745542996c9b8d5e70,gemma3-4b,lora,without_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,The Black Tunnel
+5ac23ff0554299636651994d,gemma3-4b,lora,without_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,1988
+5ae4a3265542995ad6573de5,gemma3-4b,lora,without_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma",Japan
+5ae0361155429925eb1afc2c,gemma3-4b,lora,without_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,"L'Oiseau Blanc was flown by several pilots, including René Fonvielle, Jean-Gaston Billy, and André Bauche."
+5abc0a5d5542993f40c73c64,gemma3-4b,lora,without_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,yes
+5a7cc50e554299452d57ba3e,gemma3-4b,lora,without_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,Letters to Cleo
+5abf63f15542997ec76fd3ea,gemma3-4b,lora,without_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,1922
+5a8ef2a75542995a26add583,gemma3-4b,lora,without_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,1992
+5a80721b554299485f5985ef,gemma3-4b,lora,without_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,World War II
+5ab51dae5542991779162d82,gemma3-4b,lora,without_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,no
+5a7571135542992d0ec05f98,gemma3-4b,lora,without_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,Boston
+5a7a0e1e5542990783324e1a,gemma3-4b,lora,without_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,Manchester Terrier
+5a74106b55429979e288289e,gemma3-4b,lora,without_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,unknown
+5a79311755429970f5fffe67,gemma3-4b,lora,without_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,1989
+5ab2d3df554299194fa9352c,gemma3-4b,lora,without_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,Ethiopia's independence.
+5a760ab65542994ccc918697,gemma3-4b,lora,without_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,Lyndon B. Johnson
+5a7d54165542995f4f402256,gemma3-4b,lora,without_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,North Sea
+5ab859a955429934fafe6d7b,gemma3-4b,lora,without_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,Phoebe Bridgers
+5add61d65542995b365fab21,gemma3-4b,lora,without_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,The Shanghai Cooperation Organization (SCO)
+5a8e068b5542995085b37384,gemma3-4b,lora,without_rag,Are Ferocactus and Silene both types of plant?,yes,yes
+5abbf698554299114383a0b5,gemma3-4b,lora,without_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,Whirlybird
+5a8e1027554299653c1aa15f,gemma3-4b,lora,without_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,unknown
+5ab84bf555429916710eb01f,gemma3-4b,lora,without_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462",Carrefour
+5a77724455429972597f153e,gemma3-4b,lora,without_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,Indianapolis Motor Speedway
+5a87c13f5542996e4f30890c,gemma3-4b,lora,without_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,Florence
+5ab96ab755429970cfb8eacd,gemma3-4b,lora,without_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh",Greg Kurstin
+5a8a43eb5542996c9b8d5e82,gemma3-4b,lora,without_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",Melbourne
+5ae73acb5542991e8301cc07,gemma3-4b,lora,without_rag,D1NZ is a series based on what oversteering technique?,Drifting,Roast battle
+5a7320565542991f9a20c61d,gemma3-4b,lora,without_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,Jerry Glanville
+5ae32e125542991a06ce9946,gemma3-4b,lora,without_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",unknown
+5adc53f75542996e6852530a,gemma3-4b,lora,without_rag,Are both Cypress and Ajuga genera?,no,yes
+5a8b20335542996c9b8d5fb3,gemma3-4b,lora,without_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,Dell Curry
+5a85fb085542994775f606de,gemma3-4b,lora,without_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,unknown
+5a7be2595542997c3ec972ac,gemma3-4b,lora,without_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,Emma Bull
+5a77152355429966f1a36c2e,gemma3-4b,lora,without_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,Roud Folk Song Index 566
+5a8f4c8d554299458435d5a3,gemma3-4b,lora,without_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,two
+5a80840f554299485f59863b,gemma3-4b,lora,without_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,Teen Wolf
+5a8361b65542992ef85e22a0,gemma3-4b,lora,without_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,Ring Magazine
+5ae7ba7a5542993210983f12,gemma3-4b,lora,without_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,Usher
+5ac2acff55429921a00ab02b,gemma3-4b,lora,without_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,unknown
+5aba7cfe554299232ef4a2fd,gemma3-4b,lora,without_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,Carabao
+5ae5aba0554299546bf82f17,gemma3-4b,lora,without_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Raven
+5ae1f4cb554299234fd0436d,gemma3-4b,lora,without_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants",unknown
+5ae7e1fc55429952e35ea9cc,gemma3-4b,lora,without_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,Orange
+5ae37c765542992f92d822d4,gemma3-4b,lora,without_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Romeo & Juliet
+5ae33c4d5542992f92d82262,gemma3-4b,lora,without_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Bill Clinton
+5a77cb335542997042120b3a,gemma3-4b,lora,without_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,Felicity Gilmore
+5a8979f4554299669944a52e,gemma3-4b,lora,without_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,unknown
+5a713ea95542994082a3e6e4,gemma3-4b,lora,without_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,Maya
+5a78bd9b554299078472774a,gemma3-4b,lora,without_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,British
+5a7625e8554299109176e66a,gemma3-4b,lora,without_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,1867
+5ae2dd2055429928c423950d,gemma3-4b,lora,without_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,Orleans
+5abdf12255429976d4830a2f,gemma3-4b,lora,without_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,Bob Seger
+5a88658955429938390d3f47,gemma3-4b,lora,without_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,Selective service
+5a86ebac55429960ec39b6d6,gemma3-4b,lora,without_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.","Mars, Incorporated"
+5aba5d2e55429901930fa799,gemma3-4b,lora,without_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,Donna Rice
+5ae5736e5542990ba0bbb2b3,gemma3-4b,lora,without_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949","June 2, 1947"
+5ae005b555429942ec259bec,gemma3-4b,lora,without_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,1885
+5a7759fc5542993569682d60,gemma3-4b,lora,without_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain","Tenerife and La Gomera, Canary Islands, Spain."
+5a835478554299123d8c20ed,gemma3-4b,lora,without_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,unknown
+5aba749055429901930fa7d8,gemma3-4b,lora,without_rag,What occupation do Chris Menges and Aram Avakian share?,director,Software engineers
+5abfb3425542990832d3a1c0,gemma3-4b,lora,without_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,The Information
+5ac3165c5542995ef918c10a,gemma3-4b,lora,without_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,Ben Affleck
+5ae53b545542990ba0bbb23c,gemma3-4b,lora,without_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,unknown
+5ae224da554299234fd043ee,gemma3-4b,lora,without_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,yes
+5ae2b770554299495565db0f,gemma3-4b,lora,without_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,November
+5a80b3a9554299485f5986cc,gemma3-4b,lora,without_rag,Tysons Galleria is located in what county?,Fairfax County,Fairfax
+5a8e0a005542995085b373a1,gemma3-4b,lora,without_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,unknown
+5ac1b8ee5542994d76dccedc,gemma3-4b,lora,without_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,gemma3-4b,lora,without_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,unknown
+5a84c4135542994c784dda31,gemma3-4b,lora,without_rag,Are Yingkou and Fuding the same level of city?,no,no
+5a8b57f25542995d1e6f1371,gemma3-4b,lora,with_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,yes
+5a8c7595554299585d9e36b6,gemma3-4b,lora,with_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,United States ambassador to Ghana and to Czechoslovakia
+5a85ea095542994775f606a8,gemma3-4b,lora,with_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,unknown
+5adbf0a255429947ff17385a,gemma3-4b,lora,with_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,yes
+5a8e3ea95542995a26add48d,gemma3-4b,lora,with_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",unknown
+5abd94525542992ac4f382d2,gemma3-4b,lora,with_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,YG Entertainment
+5a85b2d95542997b5ce40028,gemma3-4b,lora,with_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,Eenasul Fateh
+5a87ab905542996e4f3088c1,gemma3-4b,lora,with_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated","4,000"
+5a7bbb64554299042af8f7cc,gemma3-4b,lora,with_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Annie Morton
+5a8db19d5542994ba4e3dd00,gemma3-4b,lora,with_rag,Are Local H and For Against both from the United States?,yes,yes
+5a7166395542994082a3e814,gemma3-4b,lora,with_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,Kansas Song
+5a877e5d5542993e715abf7d,gemma3-4b,lora,with_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,David Diamond and David Weissman
+5ab3b0bf5542992ade7c6e39,gemma3-4b,lora,with_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,unknown
+5ab56e32554299637185c594,gemma3-4b,lora,with_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,yes
+5ab6d09255429954757d337d,gemma3-4b,lora,with_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,unknown
+5a75e05c55429976ec32bc5f,gemma3-4b,lora,with_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",unknown
+5ab3e45655429976abd1bcd4,gemma3-4b,lora,with_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,ECAC Hockey
+5ab29c24554299449642c932,gemma3-4b,lora,with_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,yes
+5ae0d4c9554299603e418468,gemma3-4b,lora,with_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,Nixon
+5a8133725542995ce29dcbdb,gemma3-4b,lora,with_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Robert Erskine Childers
+5ae7a8175542993210983ed8,gemma3-4b,lora,with_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,Sergio Pérez
+5ae6050f55429929b0807a5e,gemma3-4b,lora,with_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,Jim Cummings
+5adddccd5542997dc7907069,gemma3-4b,lora,with_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,Front Row
+5ae2070a5542994d89d5b313,gemma3-4b,lora,with_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,Wolf Alice
+5ae22b8d554299234fd0440f,gemma3-4b,lora,with_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,The IFFHS World's Best Goalkeeper
+5a722b8655429971e9dc9329,gemma3-4b,lora,with_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,Lee Hazlewood
+5adf37a95542995ec70e8f97,gemma3-4b,lora,with_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,unknown
+5abd259d55429924427fcf1a,gemma3-4b,lora,with_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,yes
+5a828c8355429966c78a6a50,gemma3-4b,lora,with_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,yes
+5a8a3e745542996c9b8d5e70,gemma3-4b,lora,with_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,Crusaders of Khazan
+5ac23ff0554299636651994d,gemma3-4b,lora,with_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,2000
+5ae4a3265542995ad6573de5,gemma3-4b,lora,with_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma",Buck-Tick hails from Japan.
+5ae0361155429925eb1afc2c,gemma3-4b,lora,with_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,Charles Nungesser
+5abc0a5d5542993f40c73c64,gemma3-4b,lora,with_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,no
+5a7cc50e554299452d57ba3e,gemma3-4b,lora,with_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,Letters to Cleo
+5abf63f15542997ec76fd3ea,gemma3-4b,lora,with_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,1923
+5a8ef2a75542995a26add583,gemma3-4b,lora,with_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,Carlo Rovelli
+5a80721b554299485f5985ef,gemma3-4b,lora,with_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,World War I and World War II
+5ab51dae5542991779162d82,gemma3-4b,lora,with_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,no
+5a7571135542992d0ec05f98,gemma3-4b,lora,with_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,New York City
+5a7a0e1e5542990783324e1a,gemma3-4b,lora,with_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,Scotch Collie
+5a74106b55429979e288289e,gemma3-4b,lora,with_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,"Mumbai, Maharashtra"
+5a79311755429970f5fffe67,gemma3-4b,lora,with_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,unknown
+5ab2d3df554299194fa9352c,gemma3-4b,lora,with_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,Ethiopian sovereignty
+5a760ab65542994ccc918697,gemma3-4b,lora,with_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,Nelson Rockefeller
+5a7d54165542995f4f402256,gemma3-4b,lora,with_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,Dirleton Castle
+5ab859a955429934fafe6d7b,gemma3-4b,lora,with_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,Phil Spector
+5add61d65542995b365fab21,gemma3-4b,lora,with_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,unknown
+5a8e068b5542995085b37384,gemma3-4b,lora,with_rag,Are Ferocactus and Silene both types of plant?,yes,yes
+5abbf698554299114383a0b5,gemma3-4b,lora,with_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,English Electric Canberra
+5a8e1027554299653c1aa15f,gemma3-4b,lora,with_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,"2014, Pac-12"
+5ab84bf555429916710eb01f,gemma3-4b,lora,with_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462","1,462"
+5a77724455429972597f153e,gemma3-4b,lora,with_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,unknown
+5a87c13f5542996e4f30890c,gemma3-4b,lora,with_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,Rome
+5ab96ab755429970cfb8eacd,gemma3-4b,lora,with_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh","Max Martin, Savan Kotecha and Ilya Salmanzadeh"
+5a8a43eb5542996c9b8d5e82,gemma3-4b,lora,with_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",Marion
+5ae73acb5542991e8301cc07,gemma3-4b,lora,with_rag,D1NZ is a series based on what oversteering technique?,Drifting,Drifting
+5a7320565542991f9a20c61d,gemma3-4b,lora,with_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,Keith Bostic
+5ae32e125542991a06ce9946,gemma3-4b,lora,with_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",unknown
+5adc53f75542996e6852530a,gemma3-4b,lora,with_rag,Are both Cypress and Ajuga genera?,no,yes
+5a8b20335542996c9b8d5fb3,gemma3-4b,lora,with_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,"Tyrone Curtis ""Muggsy"" Bogues"
+5a85fb085542994775f606de,gemma3-4b,lora,with_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,Steven Spielberg
+5a7be2595542997c3ec972ac,gemma3-4b,lora,with_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,Virginia Woolf
+5a77152355429966f1a36c2e,gemma3-4b,lora,with_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,unknown
+5a8f4c8d554299458435d5a3,gemma3-4b,lora,with_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,70
+5a80840f554299485f59863b,gemma3-4b,lora,with_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,Charmed
+5a8361b65542992ef85e22a0,gemma3-4b,lora,with_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,IBF
+5ae7ba7a5542993210983f12,gemma3-4b,lora,with_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,Usher
+5ac2acff55429921a00ab02b,gemma3-4b,lora,with_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,unknown
+5aba7cfe554299232ef4a2fd,gemma3-4b,lora,with_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,Carabao Cup
+5ae5aba0554299546bf82f17,gemma3-4b,lora,with_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Teen Titans
+5ae1f4cb554299234fd0436d,gemma3-4b,lora,with_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants","276,170"
+5ae7e1fc55429952e35ea9cc,gemma3-4b,lora,with_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,orange
+5ae37c765542992f92d822d4,gemma3-4b,lora,with_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Tromeo and Juliet
+5ae33c4d5542992f92d82262,gemma3-4b,lora,with_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Bill Clinton
+5a77cb335542997042120b3a,gemma3-4b,lora,with_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,John John Florence
+5a8979f4554299669944a52e,gemma3-4b,lora,with_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,unknown
+5a713ea95542994082a3e6e4,gemma3-4b,lora,with_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,Ais
+5a78bd9b554299078472774a,gemma3-4b,lora,with_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,British
+5a7625e8554299109176e66a,gemma3-4b,lora,with_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,1865
+5ae2dd2055429928c423950d,gemma3-4b,lora,with_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,unknown
+5abdf12255429976d4830a2f,gemma3-4b,lora,with_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,Bob Seger
+5a88658955429938390d3f47,gemma3-4b,lora,with_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,only men
+5a86ebac55429960ec39b6d6,gemma3-4b,lora,with_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.",Mondelez International
+5aba5d2e55429901930fa799,gemma3-4b,lora,with_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,Monica Samille Lewinsky
+5ae5736e5542990ba0bbb2b3,gemma3-4b,lora,with_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949","April 1, 1949"
+5ae005b555429942ec259bec,gemma3-4b,lora,with_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,2002
+5a7759fc5542993569682d60,gemma3-4b,lora,with_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain","Teide National Park is located in Tenerife (Canary Islands, Spain).
+Garajonay National Park is located in the center and north of the island of La Gomera (Canary Islands, Spain)."
+5a835478554299123d8c20ed,gemma3-4b,lora,with_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,more than 250 million
+5aba749055429901930fa7d8,gemma3-4b,lora,with_rag,What occupation do Chris Menges and Aram Avakian share?,director,film director
+5abfb3425542990832d3a1c0,gemma3-4b,lora,with_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,The Conversation
+5ac3165c5542995ef918c10a,gemma3-4b,lora,with_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,John Waters
+5ae53b545542990ba0bbb23c,gemma3-4b,lora,with_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,Flamingo Las Vegas
+5ae224da554299234fd043ee,gemma3-4b,lora,with_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,yes
+5ae2b770554299495565db0f,gemma3-4b,lora,with_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,March and April
+5a80b3a9554299485f5986cc,gemma3-4b,lora,with_rag,Tysons Galleria is located in what county?,Fairfax County,McLean
+5a8e0a005542995085b373a1,gemma3-4b,lora,with_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,IT products and services
+5ac1b8ee5542994d76dccedc,gemma3-4b,lora,with_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,gemma3-4b,lora,with_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,Beijing
+5a84c4135542994c784dda31,gemma3-4b,lora,with_rag,Are Yingkou and Fuding the same level of city?,no,no
+5a8b57f25542995d1e6f1371,qwen3.5-4b,base,without_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,No
+5a8c7595554299585d9e36b6,qwen3.5-4b,base,without_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,No
+5a85ea095542994775f606a8,qwen3.5-4b,base,without_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,Yes
+5adbf0a255429947ff17385a,qwen3.5-4b,base,without_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,Yes
+5a8e3ea95542995a26add48d,qwen3.5-4b,base,without_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",No
+5abd94525542992ac4f382d2,qwen3.5-4b,base,without_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,YG Entertainment
+5a85b2d95542997b5ce40028,qwen3.5-4b,base,without_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,No
+5a87ab905542996e4f3088c1,qwen3.5-4b,base,without_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated",no
+5a7bbb64554299042af8f7cc,qwen3.5-4b,base,without_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Unknown
+5a8db19d5542994ba4e3dd00,qwen3.5-4b,base,without_rag,Are Local H and For Against both from the United States?,yes,Yes
+5a7166395542994082a3e814,qwen3.5-4b,base,without_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,Yes
+5a877e5d5542993e715abf7d,qwen3.5-4b,base,without_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,Yes
+5ab3b0bf5542992ade7c6e39,qwen3.5-4b,base,without_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,No
+5ab56e32554299637185c594,qwen3.5-4b,base,without_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,Yes
+5ab6d09255429954757d337d,qwen3.5-4b,base,without_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,yes
+5a75e05c55429976ec32bc5f,qwen3.5-4b,base,without_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",Unknown
+5ab3e45655429976abd1bcd4,qwen3.5-4b,base,without_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,yes
+5ab29c24554299449642c932,qwen3.5-4b,base,without_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,Yes
+5ae0d4c9554299603e418468,qwen3.5-4b,base,without_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,yes
+5a8133725542995ce29dcbdb,qwen3.5-4b,base,without_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Robert Erskine Childers
+5ae7a8175542993210983ed8,qwen3.5-4b,base,without_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,No
+5ae6050f55429929b0807a5e,qwen3.5-4b,base,without_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,No
+5adddccd5542997dc7907069,qwen3.5-4b,base,without_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,Yes
+5ae2070a5542994d89d5b313,qwen3.5-4b,base,without_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,no
+5ae22b8d554299234fd0440f,qwen3.5-4b,base,without_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,No
+5a722b8655429971e9dc9329,qwen3.5-4b,base,without_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,No
+5adf37a95542995ec70e8f97,qwen3.5-4b,base,without_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,yes
+5abd259d55429924427fcf1a,qwen3.5-4b,base,without_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,Yes
+5a828c8355429966c78a6a50,qwen3.5-4b,base,without_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,Yes
+5a8a3e745542996c9b8d5e70,qwen3.5-4b,base,without_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,No
+5ac23ff0554299636651994d,qwen3.5-4b,base,without_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,No
+5ae4a3265542995ad6573de5,qwen3.5-4b,base,without_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma",no
+5ae0361155429925eb1afc2c,qwen3.5-4b,base,without_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,No
+5abc0a5d5542993f40c73c64,qwen3.5-4b,base,without_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,No
+5a7cc50e554299452d57ba3e,qwen3.5-4b,base,without_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,unknown
+5abf63f15542997ec76fd3ea,qwen3.5-4b,base,without_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,no
+5a8ef2a75542995a26add583,qwen3.5-4b,base,without_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,no
+5a80721b554299485f5985ef,qwen3.5-4b,base,without_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,no
+5ab51dae5542991779162d82,qwen3.5-4b,base,without_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,No
+5a7571135542992d0ec05f98,qwen3.5-4b,base,without_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,New York
+5a7a0e1e5542990783324e1a,qwen3.5-4b,base,without_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,Scotch Collie
+5a74106b55429979e288289e,qwen3.5-4b,base,without_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,No
+5a79311755429970f5fffe67,qwen3.5-4b,base,without_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,1963
+5ab2d3df554299194fa9352c,qwen3.5-4b,base,without_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,Yes
+5a760ab65542994ccc918697,qwen3.5-4b,base,without_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,no
+5a7d54165542995f4f402256,qwen3.5-4b,base,without_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,no
+5ab859a955429934fafe6d7b,qwen3.5-4b,base,without_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,No
+5add61d65542995b365fab21,qwen3.5-4b,base,without_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,no
+5a8e068b5542995085b37384,qwen3.5-4b,base,without_rag,Are Ferocactus and Silene both types of plant?,yes,Yes
+5abbf698554299114383a0b5,qwen3.5-4b,base,without_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,Unknown
+5a8e1027554299653c1aa15f,qwen3.5-4b,base,without_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,No
+5ab84bf555429916710eb01f,qwen3.5-4b,base,without_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462",unknown
+5a77724455429972597f153e,qwen3.5-4b,base,without_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,No
+5a87c13f5542996e4f30890c,qwen3.5-4b,base,without_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,No
+5ab96ab755429970cfb8eacd,qwen3.5-4b,base,without_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh",Yes
+5a8a43eb5542996c9b8d5e82,qwen3.5-4b,base,without_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",No
+5ae73acb5542991e8301cc07,qwen3.5-4b,base,without_rag,D1NZ is a series based on what oversteering technique?,Drifting,No
+5a7320565542991f9a20c61d,qwen3.5-4b,base,without_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,no
+5ae32e125542991a06ce9946,qwen3.5-4b,base,without_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",Unknown
+5adc53f75542996e6852530a,qwen3.5-4b,base,without_rag,Are both Cypress and Ajuga genera?,no,Yes
+5a8b20335542996c9b8d5fb3,qwen3.5-4b,base,without_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,Yes
+5a85fb085542994775f606de,qwen3.5-4b,base,without_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,Unknown
+5a7be2595542997c3ec972ac,qwen3.5-4b,base,without_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,no
+5a77152355429966f1a36c2e,qwen3.5-4b,base,without_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,No
+5a8f4c8d554299458435d5a3,qwen3.5-4b,base,without_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,unknown
+5a80840f554299485f59863b,qwen3.5-4b,base,without_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,Yes
+5a8361b65542992ef85e22a0,qwen3.5-4b,base,without_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,Yes
+5ae7ba7a5542993210983f12,qwen3.5-4b,base,without_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,No
+5ac2acff55429921a00ab02b,qwen3.5-4b,base,without_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,Unknown
+5aba7cfe554299232ef4a2fd,qwen3.5-4b,base,without_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,EFL Cup
+5ae5aba0554299546bf82f17,qwen3.5-4b,base,without_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Yes
+5ae1f4cb554299234fd0436d,qwen3.5-4b,base,without_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants",Unknown
+5ae7e1fc55429952e35ea9cc,qwen3.5-4b,base,without_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,Yes
+5ae37c765542992f92d822d4,qwen3.5-4b,base,without_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Yes
+5ae33c4d5542992f92d82262,qwen3.5-4b,base,without_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Yes
+5a77cb335542997042120b3a,qwen3.5-4b,base,without_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,No
+5a8979f4554299669944a52e,qwen3.5-4b,base,without_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,No
+5a713ea95542994082a3e6e4,qwen3.5-4b,base,without_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,no
+5a78bd9b554299078472774a,qwen3.5-4b,base,without_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,British
+5a7625e8554299109176e66a,qwen3.5-4b,base,without_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,Yes
+5ae2dd2055429928c423950d,qwen3.5-4b,base,without_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,Unknown
+5abdf12255429976d4830a2f,qwen3.5-4b,base,without_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,No
+5a88658955429938390d3f47,qwen3.5-4b,base,without_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,Yes
+5a86ebac55429960ec39b6d6,qwen3.5-4b,base,without_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.",Yes
+5aba5d2e55429901930fa799,qwen3.5-4b,base,without_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,No
+5ae5736e5542990ba0bbb2b3,qwen3.5-4b,base,without_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949",No
+5ae005b555429942ec259bec,qwen3.5-4b,base,without_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,No
+5a7759fc5542993569682d60,qwen3.5-4b,base,without_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain",Spain
+5a835478554299123d8c20ed,qwen3.5-4b,base,without_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,Unknown
+5aba749055429901930fa7d8,qwen3.5-4b,base,without_rag,What occupation do Chris Menges and Aram Avakian share?,director,No
+5abfb3425542990832d3a1c0,qwen3.5-4b,base,without_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,Yes
+5ac3165c5542995ef918c10a,qwen3.5-4b,base,without_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,No
+5ae53b545542990ba0bbb23c,qwen3.5-4b,base,without_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,No
+5ae224da554299234fd043ee,qwen3.5-4b,base,without_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,Yes
+5ae2b770554299495565db0f,qwen3.5-4b,base,without_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,No
+5a80b3a9554299485f5986cc,qwen3.5-4b,base,without_rag,Tysons Galleria is located in what county?,Fairfax County,"Tysons Corner is located in Fairfax County, Virginia."
+5a8e0a005542995085b373a1,qwen3.5-4b,base,without_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,no
+5ac1b8ee5542994d76dccedc,qwen3.5-4b,base,without_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,qwen3.5-4b,base,without_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,No
+5a84c4135542994c784dda31,qwen3.5-4b,base,without_rag,Are Yingkou and Fuding the same level of city?,no,No
+5a8b57f25542995d1e6f1371,qwen3.5-4b,base,with_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,Yes
+5a8c7595554299585d9e36b6,qwen3.5-4b,base,with_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,United States ambassador to Ghana and to Czechoslovakia and Chief of Protocol of the United States
+5a85ea095542994775f606a8,qwen3.5-4b,base,with_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,Unknown
+5adbf0a255429947ff17385a,qwen3.5-4b,base,with_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,No
+5a8e3ea95542995a26add48d,qwen3.5-4b,base,with_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",unknown
+5abd94525542992ac4f382d2,qwen3.5-4b,base,with_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,YG Entertainment
+5a85b2d95542997b5ce40028,qwen3.5-4b,base,with_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,Yes
+5a87ab905542996e4f3088c1,qwen3.5-4b,base,with_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated","4,000"
+5a7bbb64554299042af8f7cc,qwen3.5-4b,base,with_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Terry Richardson
+5a8db19d5542994ba4e3dd00,qwen3.5-4b,base,with_rag,Are Local H and For Against both from the United States?,yes,Yes
+5a7166395542994082a3e814,qwen3.5-4b,base,with_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,Kansas Song
+5a877e5d5542993e715abf7d,qwen3.5-4b,base,with_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,Unknown
+5ab3b0bf5542992ade7c6e39,qwen3.5-4b,base,with_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,unknown
+5ab56e32554299637185c594,qwen3.5-4b,base,with_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,Yes
+5ab6d09255429954757d337d,qwen3.5-4b,base,with_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,Unknown
+5a75e05c55429976ec32bc5f,qwen3.5-4b,base,with_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",Unknown
+5ab3e45655429976abd1bcd4,qwen3.5-4b,base,with_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,unknown
+5ab29c24554299449642c932,qwen3.5-4b,base,with_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,Yes
+5ae0d4c9554299603e418468,qwen3.5-4b,base,with_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,1953 to 1961
+5a8133725542995ce29dcbdb,qwen3.5-4b,base,with_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Robert Erskine Childers
+5ae7a8175542993210983ed8,qwen3.5-4b,base,with_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,Sergio Pérez
+5ae6050f55429929b0807a5e,qwen3.5-4b,base,with_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,No
+5adddccd5542997dc7907069,qwen3.5-4b,base,with_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,Unknown
+5ae2070a5542994d89d5b313,qwen3.5-4b,base,with_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,unknown
+5ae22b8d554299234fd0440f,qwen3.5-4b,base,with_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,no
+5a722b8655429971e9dc9329,qwen3.5-4b,base,with_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,Unknown
+5adf37a95542995ec70e8f97,qwen3.5-4b,base,with_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,unknown
+5abd259d55429924427fcf1a,qwen3.5-4b,base,with_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,Yes
+5a828c8355429966c78a6a50,qwen3.5-4b,base,with_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,Yes
+5a8a3e745542996c9b8d5e70,qwen3.5-4b,base,with_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,Unknown
+5ac23ff0554299636651994d,qwen3.5-4b,base,with_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,unknown
+5ae4a3265542995ad6573de5,qwen3.5-4b,base,with_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma",Japan
+5ae0361155429925eb1afc2c,qwen3.5-4b,base,with_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,Charles Nungesser and François Coli
+5abc0a5d5542993f40c73c64,qwen3.5-4b,base,with_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,No
+5a7cc50e554299452d57ba3e,qwen3.5-4b,base,with_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,unknown
+5abf63f15542997ec76fd3ea,qwen3.5-4b,base,with_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,yes
+5a8ef2a75542995a26add583,qwen3.5-4b,base,with_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,2000
+5a80721b554299485f5985ef,qwen3.5-4b,base,with_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,No
+5ab51dae5542991779162d82,qwen3.5-4b,base,with_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,no
+5a7571135542992d0ec05f98,qwen3.5-4b,base,with_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,New York City
+5a7a0e1e5542990783324e1a,qwen3.5-4b,base,with_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,Scotch Collie
+5a74106b55429979e288289e,qwen3.5-4b,base,with_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,Mumbai
+5a79311755429970f5fffe67,qwen3.5-4b,base,with_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,Unknown
+5ab2d3df554299194fa9352c,qwen3.5-4b,base,with_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,Ethiopian sovereignty
+5a760ab65542994ccc918697,qwen3.5-4b,base,with_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,Nelson Rockefeller
+5a7d54165542995f4f402256,qwen3.5-4b,base,with_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,Yes
+5ab859a955429934fafe6d7b,qwen3.5-4b,base,with_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,Phil Spector
+5add61d65542995b365fab21,qwen3.5-4b,base,with_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,unknown
+5a8e068b5542995085b37384,qwen3.5-4b,base,with_rag,Are Ferocactus and Silene both types of plant?,yes,yes
+5abbf698554299114383a0b5,qwen3.5-4b,base,with_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,Unknown
+5a8e1027554299653c1aa15f,qwen3.5-4b,base,with_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,unknown
+5ab84bf555429916710eb01f,qwen3.5-4b,base,with_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462","1,462"
+5a77724455429972597f153e,qwen3.5-4b,base,with_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,Unknown
+5a87c13f5542996e4f30890c,qwen3.5-4b,base,with_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,Rome
+5ab96ab755429970cfb8eacd,qwen3.5-4b,base,with_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh","Max Martin, Savan Kotecha, and Ilya Salmanzadeh."
+5a8a43eb5542996c9b8d5e82,qwen3.5-4b,base,with_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",No
+5ae73acb5542991e8301cc07,qwen3.5-4b,base,with_rag,D1NZ is a series based on what oversteering technique?,Drifting,Yes
+5a7320565542991f9a20c61d,qwen3.5-4b,base,with_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,Jerry Glanville
+5ae32e125542991a06ce9946,qwen3.5-4b,base,with_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",unknown
+5adc53f75542996e6852530a,qwen3.5-4b,base,with_rag,Are both Cypress and Ajuga genera?,no,no
+5a8b20335542996c9b8d5fb3,qwen3.5-4b,base,with_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,No
+5a85fb085542994775f606de,qwen3.5-4b,base,with_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,Michael Finnell
+5a7be2595542997c3ec972ac,qwen3.5-4b,base,with_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,Virginia Woolf
+5a77152355429966f1a36c2e,qwen3.5-4b,base,with_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,unknown
+5a8f4c8d554299458435d5a3,qwen3.5-4b,base,with_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,unknown
+5a80840f554299485f59863b,qwen3.5-4b,base,with_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,Charmed
+5a8361b65542992ef85e22a0,qwen3.5-4b,base,with_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,International Boxing Hall of Fame
+5ae7ba7a5542993210983f12,qwen3.5-4b,base,with_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,Unknown
+5ac2acff55429921a00ab02b,qwen3.5-4b,base,with_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,unknown
+5aba7cfe554299232ef4a2fd,qwen3.5-4b,base,with_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,Carabao Cup
+5ae5aba0554299546bf82f17,qwen3.5-4b,base,with_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Yes
+5ae1f4cb554299234fd0436d,qwen3.5-4b,base,with_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants",unknown
+5ae7e1fc55429952e35ea9cc,qwen3.5-4b,base,with_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,Orange
+5ae37c765542992f92d822d4,qwen3.5-4b,base,with_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Tromeo and Juliet
+5ae33c4d5542992f92d82262,qwen3.5-4b,base,with_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Yes
+5a77cb335542997042120b3a,qwen3.5-4b,base,with_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,Yes
+5a8979f4554299669944a52e,qwen3.5-4b,base,with_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,unknown
+5a713ea95542994082a3e6e4,qwen3.5-4b,base,with_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,unknown
+5a78bd9b554299078472774a,qwen3.5-4b,base,with_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,yes
+5a7625e8554299109176e66a,qwen3.5-4b,base,with_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,1865
+5ae2dd2055429928c423950d,qwen3.5-4b,base,with_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,Lempster
+5abdf12255429976d4830a2f,qwen3.5-4b,base,with_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,Bob Seger
+5a88658955429938390d3f47,qwen3.5-4b,base,with_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,yes
+5a86ebac55429960ec39b6d6,qwen3.5-4b,base,with_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.",Mondelez International
+5aba5d2e55429901930fa799,qwen3.5-4b,base,with_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,Monica Lewinsky
+5ae5736e5542990ba0bbb2b3,qwen3.5-4b,base,with_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949",Yes
+5ae005b555429942ec259bec,qwen3.5-4b,base,with_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,unknown
+5a7759fc5542993569682d60,qwen3.5-4b,base,with_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain","Teide National Park is located in Tenerife (Canary Islands, Spain), and Garajonay National Park is located in the center and north of the island of La Gomera (Canary Islands, Spain)."
+5a835478554299123d8c20ed,qwen3.5-4b,base,with_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,unknown
+5aba749055429901930fa7d8,qwen3.5-4b,base,with_rag,What occupation do Chris Menges and Aram Avakian share?,director,Director
+5abfb3425542990832d3a1c0,qwen3.5-4b,base,with_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,The Conversation
+5ac3165c5542995ef918c10a,qwen3.5-4b,base,with_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,Yes
+5ae53b545542990ba0bbb23c,qwen3.5-4b,base,with_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,Las Vegas
+5ae224da554299234fd043ee,qwen3.5-4b,base,with_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,no
+5ae2b770554299495565db0f,qwen3.5-4b,base,with_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,March and April
+5a80b3a9554299485f5986cc,qwen3.5-4b,base,with_rag,Tysons Galleria is located in what county?,Fairfax County,Fairfax
+5a8e0a005542995085b373a1,qwen3.5-4b,base,with_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,IT products and services
+5ac1b8ee5542994d76dccedc,qwen3.5-4b,base,with_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,qwen3.5-4b,base,with_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,No
+5a84c4135542994c784dda31,qwen3.5-4b,base,with_rag,Are Yingkou and Fuding the same level of city?,no,no
+5a8b57f25542995d1e6f1371,qwen3.5-4b,lora,without_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,no
+5a8c7595554299585d9e36b6,qwen3.5-4b,lora,without_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,no
+5a85ea095542994775f606a8,qwen3.5-4b,lora,without_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,The Expanse
+5adbf0a255429947ff17385a,qwen3.5-4b,lora,without_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,yes
+5a8e3ea95542995a26add48d,qwen3.5-4b,lora,without_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",New York City
+5abd94525542992ac4f382d2,qwen3.5-4b,lora,without_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,YG Entertainment
+5a85b2d95542997b5ce40028,qwen3.5-4b,lora,without_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,no
+5a87ab905542996e4f3088c1,qwen3.5-4b,lora,without_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated","1,500"
+5a7bbb64554299042af8f7cc,qwen3.5-4b,lora,without_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Annie Morton
+5a8db19d5542994ba4e3dd00,qwen3.5-4b,lora,without_rag,Are Local H and For Against both from the United States?,yes,yes
+5a7166395542994082a3e814,qwen3.5-4b,lora,without_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,Fight Song
+5a877e5d5542993e715abf7d,qwen3.5-4b,lora,without_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,David Koepp
+5ab3b0bf5542992ade7c6e39,qwen3.5-4b,lora,without_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,1998
+5ab56e32554299637185c594,qwen3.5-4b,lora,without_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,yes
+5ab6d09255429954757d337d,qwen3.5-4b,lora,without_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,1990-2013
+5a75e05c55429976ec32bc5f,qwen3.5-4b,lora,without_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",unknown
+5ab3e45655429976abd1bcd4,qwen3.5-4b,lora,without_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,ECAC
+5ab29c24554299449642c932,qwen3.5-4b,lora,without_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,yes
+5ae0d4c9554299603e418468,qwen3.5-4b,lora,without_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,1981–1989
+5a8133725542995ce29dcbdb,qwen3.5-4b,lora,without_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Henry Roth
+5ae7a8175542993210983ed8,qwen3.5-4b,lora,without_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,Sergio Pérez
+5ae6050f55429929b0807a5e,qwen3.5-4b,lora,without_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,Tails
+5adddccd5542997dc7907069,qwen3.5-4b,lora,without_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,no
+5ae2070a5542994d89d5b313,qwen3.5-4b,lora,without_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,Wolf Alice
+5ae22b8d554299234fd0440f,qwen3.5-4b,lora,without_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,World's Best Goalkeeper
+5a722b8655429971e9dc9329,qwen3.5-4b,lora,without_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,Barbra Streisand
+5adf37a95542995ec70e8f97,qwen3.5-4b,lora,without_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,1837
+5abd259d55429924427fcf1a,qwen3.5-4b,lora,without_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,yes
+5a828c8355429966c78a6a50,qwen3.5-4b,lora,without_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,yes
+5a8a3e745542996c9b8d5e70,qwen3.5-4b,lora,without_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,The Adventure
+5ac23ff0554299636651994d,qwen3.5-4b,lora,without_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,March 1998
+5ae4a3265542995ad6573de5,qwen3.5-4b,lora,without_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma",Japan
+5ae0361155429925eb1afc2c,qwen3.5-4b,lora,without_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,Charles Lindbergh
+5abc0a5d5542993f40c73c64,qwen3.5-4b,lora,without_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,no
+5a7cc50e554299452d57ba3e,qwen3.5-4b,lora,without_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,Screaming Trees
+5abf63f15542997ec76fd3ea,qwen3.5-4b,lora,without_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,1922
+5a8ef2a75542995a26add583,qwen3.5-4b,lora,without_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,1990
+5a80721b554299485f5985ef,qwen3.5-4b,lora,without_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,World War I
+5ab51dae5542991779162d82,qwen3.5-4b,lora,without_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,no
+5a7571135542992d0ec05f98,qwen3.5-4b,lora,without_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,Berkeley
+5a7a0e1e5542990783324e1a,qwen3.5-4b,lora,without_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,the Scotch Collie
+5a74106b55429979e288289e,qwen3.5-4b,lora,without_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,Bangalore
+5a79311755429970f5fffe67,qwen3.5-4b,lora,without_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,1963
+5ab2d3df554299194fa9352c,qwen3.5-4b,lora,without_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,independence
+5a760ab65542994ccc918697,qwen3.5-4b,lora,without_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,Gerald Ford
+5a7d54165542995f4f402256,qwen3.5-4b,lora,without_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,the North Sea
+5ab859a955429934fafe6d7b,qwen3.5-4b,lora,without_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,Noah Kahan
+5add61d65542995b365fab21,qwen3.5-4b,lora,without_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,Minsk
+5a8e068b5542995085b37384,qwen3.5-4b,lora,without_rag,Are Ferocactus and Silene both types of plant?,yes,yes
+5abbf698554299114383a0b5,qwen3.5-4b,lora,without_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,Avro Lancaster
+5a8e1027554299653c1aa15f,qwen3.5-4b,lora,without_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,"2001, Big 12"
+5ab84bf555429916710eb01f,qwen3.5-4b,lora,without_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462","1,000"
+5a77724455429972597f153e,qwen3.5-4b,lora,without_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,Mondial
+5a87c13f5542996e4f30890c,qwen3.5-4b,lora,without_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,Rome
+5ab96ab755429970cfb8eacd,qwen3.5-4b,lora,without_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh",No
+5a8a43eb5542996c9b8d5e82,qwen3.5-4b,lora,without_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",Brisbane
+5ae73acb5542991e8301cc07,qwen3.5-4b,lora,without_rag,D1NZ is a series based on what oversteering technique?,Drifting,drift
+5a7320565542991f9a20c61d,qwen3.5-4b,lora,without_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,Jerry Glanville
+5ae32e125542991a06ce9946,qwen3.5-4b,lora,without_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",unknown
+5adc53f75542996e6852530a,qwen3.5-4b,lora,without_rag,Are both Cypress and Ajuga genera?,no,yes
+5a8b20335542996c9b8d5fb3,qwen3.5-4b,lora,without_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,He is the only person to have played in the NBA and the WNBA.
+5a85fb085542994775f606de,qwen3.5-4b,lora,without_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,unknown
+5a7be2595542997c3ec972ac,qwen3.5-4b,lora,without_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,Virginia Woolf
+5a77152355429966f1a36c2e,qwen3.5-4b,lora,without_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,100
+5a8f4c8d554299458435d5a3,qwen3.5-4b,lora,without_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,170
+5a80840f554299485f59863b,qwen3.5-4b,lora,without_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,One Tree Hill
+5a8361b65542992ef85e22a0,qwen3.5-4b,lora,without_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,International Boxing Hall of Fame
+5ae7ba7a5542993210983f12,qwen3.5-4b,lora,without_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,Usher
+5ac2acff55429921a00ab02b,qwen3.5-4b,lora,without_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,unknown
+5aba7cfe554299232ef4a2fd,qwen3.5-4b,lora,without_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,EFL Cup
+5ae5aba0554299546bf82f17,qwen3.5-4b,lora,without_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Robin
+5ae1f4cb554299234fd0436d,qwen3.5-4b,lora,without_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants",unknown
+5ae7e1fc55429952e35ea9cc,qwen3.5-4b,lora,without_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,Orange
+5ae37c765542992f92d822d4,qwen3.5-4b,lora,without_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Romeo! Juliet!
+5ae33c4d5542992f92d82262,qwen3.5-4b,lora,without_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Bill Clinton
+5a77cb335542997042120b3a,qwen3.5-4b,lora,without_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,Kelly Clark
+5a8979f4554299669944a52e,qwen3.5-4b,lora,without_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,no
+5a713ea95542994082a3e6e4,qwen3.5-4b,lora,without_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,Mapuche
+5a78bd9b554299078472774a,qwen3.5-4b,lora,without_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,British
+5a7625e8554299109176e66a,qwen3.5-4b,lora,without_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,1819
+5ae2dd2055429928c423950d,qwen3.5-4b,lora,without_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,Concord
+5abdf12255429976d4830a2f,qwen3.5-4b,lora,without_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,Robert C Seger
+5a88658955429938390d3f47,qwen3.5-4b,lora,without_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,lottery
+5a86ebac55429960ec39b6d6,qwen3.5-4b,lora,without_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.",Nestle
+5aba5d2e55429901930fa799,qwen3.5-4b,lora,without_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,Gloria Allred
+5ae5736e5542990ba0bbb2b3,qwen3.5-4b,lora,without_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949",unknown
+5ae005b555429942ec259bec,qwen3.5-4b,lora,without_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,1900
+5a7759fc5542993569682d60,qwen3.5-4b,lora,without_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain",Spain
+5a835478554299123d8c20ed,qwen3.5-4b,lora,without_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,unknown
+5aba749055429901930fa7d8,qwen3.5-4b,lora,without_rag,What occupation do Chris Menges and Aram Avakian share?,director,architect
+5abfb3425542990832d3a1c0,qwen3.5-4b,lora,without_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,The New York Times
+5ac3165c5542995ef918c10a,qwen3.5-4b,lora,without_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,No
+5ae53b545542990ba0bbb23c,qwen3.5-4b,lora,without_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,Las Vegas
+5ae224da554299234fd043ee,qwen3.5-4b,lora,without_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,yes
+5ae2b770554299495565db0f,qwen3.5-4b,lora,without_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,October
+5a80b3a9554299485f5986cc,qwen3.5-4b,lora,without_rag,Tysons Galleria is located in what county?,Fairfax County,Loudoun County
+5a8e0a005542995085b373a1,qwen3.5-4b,lora,without_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,software
+5ac1b8ee5542994d76dccedc,qwen3.5-4b,lora,without_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,qwen3.5-4b,lora,without_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,Rabat
+5a84c4135542994c784dda31,qwen3.5-4b,lora,without_rag,Are Yingkou and Fuding the same level of city?,no,no
+5a8b57f25542995d1e6f1371,qwen3.5-4b,lora,with_rag,Were Scott Derrickson and Ed Wood of the same nationality?,yes,yes
+5a8c7595554299585d9e36b6,qwen3.5-4b,lora,with_rag,What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?,Chief of Protocol,United States ambassador to Ghana and to Czechoslovakia and also served as Chief of Protocol of the United States
+5a85ea095542994775f606a8,qwen3.5-4b,lora,with_rag,"What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",Animorphs,Animorphs
+5adbf0a255429947ff17385a,qwen3.5-4b,lora,with_rag,Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?,no,no
+5a8e3ea95542995a26add48d,qwen3.5-4b,lora,with_rag,"The director of the romantic comedy ""Big Stone Gap"" is based in what New York city?","Greenwich Village, New York City",unknown
+5abd94525542992ac4f382d2,qwen3.5-4b,lora,with_rag,2014 S/S is the debut album of a South Korean boy group that was formed by who?,YG Entertainment,YG Entertainment
+5a85b2d95542997b5ce40028,qwen3.5-4b,lora,with_rag,Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?,Eenasul Fateh,Eenasul Fateh
+5a87ab905542996e4f3088c1,qwen3.5-4b,lora,with_rag,The arena where the Lewiston Maineiacs played their home games can seat how many people?,"3,677 seated","4,000"
+5a7bbb64554299042af8f7cc,qwen3.5-4b,lora,with_rag,"Who is older, Annie Morton or Terry Richardson?",Terry Richardson,Terry Richardson
+5a8db19d5542994ba4e3dd00,qwen3.5-4b,lora,with_rag,Are Local H and For Against both from the United States?,yes,yes
+5a7166395542994082a3e814,qwen3.5-4b,lora,with_rag,"What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?",Kansas Song,Kansas Song
+5a877e5d5542993e715abf7d,qwen3.5-4b,lora,with_rag,"What screenwriter with credits for ""Evolution"" co-wrote a film starring Nicolas Cage and Téa Leoni?",David Weissman,David Weissman
+5ab3b0bf5542992ade7c6e39,qwen3.5-4b,lora,with_rag,What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?,1999,unknown
+5ab56e32554299637185c594,qwen3.5-4b,lora,with_rag,Are Random House Tower and 888 7th Avenue both used for real estate?,no,yes
+5ab6d09255429954757d337d,qwen3.5-4b,lora,with_rag,The football manager who recruited David Beckham managed Manchester United during what timeframe?,from 1986 to 2013,unknown
+5a75e05c55429976ec32bc5f,qwen3.5-4b,lora,with_rag,Brown State Fishing Lake is in a country that has a population of how many inhabitants ?,"9,984",unknown
+5ab3e45655429976abd1bcd4,qwen3.5-4b,lora,with_rag,The Vermont Catamounts men's soccer team currently competes in a conference that was formerly known as what from 1988 to 1996?,the North Atlantic Conference,unknown
+5ab29c24554299449642c932,qwen3.5-4b,lora,with_rag,Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?,yes,yes
+5ae0d4c9554299603e418468,qwen3.5-4b,lora,with_rag,Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?,1969 until 1974,1953 to 1961
+5a8133725542995ce29dcbdb,qwen3.5-4b,lora,with_rag,"Which writer was from England, Henry Roth or Robert Erskine Childers?",Robert Erskine Childers DSC,Robert Erskine Childers
+5ae7a8175542993210983ed8,qwen3.5-4b,lora,with_rag,Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?,Pedro Rodríguez,Sergio Pérez
+5ae6050f55429929b0807a5e,qwen3.5-4b,lora,with_rag,This singer of A Rather Blustery Day also voiced what hedgehog?,Sonic,Dr. Robotnik
+5adddccd5542997dc7907069,qwen3.5-4b,lora,with_rag,"Aside from the Apple Remote, what other device can control the program Apple Remote was originally designed to interact with?",keyboard function keys,unknown
+5ae2070a5542994d89d5b313,qwen3.5-4b,lora,with_rag,"Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? ",Badly Drawn Boy,Badly Drawn Boy
+5ae22b8d554299234fd0440f,qwen3.5-4b,lora,with_rag,What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?,World's Best Goalkeeper,World's Best Goalkeeper
+5a722b8655429971e9dc9329,qwen3.5-4b,lora,with_rag,Who was the writer of These Boots Are Made for Walkin' and who died in 2007?,Barton Lee Hazlewood,Lee Hazlewood and Frank Sinatra
+5adf37a95542995ec70e8f97,qwen3.5-4b,lora,with_rag,"The 2011–12 VCU Rams men's basketball team, led by third year head coach Shaka Smart, represented Virginia Commonwealth University which was founded in what year?",1838,unknown
+5abd259d55429924427fcf1a,qwen3.5-4b,lora,with_rag,"Are both Dictyosperma, and Huernia described as a genus?",yes,yes
+5a828c8355429966c78a6a50,qwen3.5-4b,lora,with_rag,Kaiser Ventures corporation was founded by an American industrialist who became known as the father of modern American shipbuilding?,Henry J. Kaiser,yes
+5a8a3e745542996c9b8d5e70,qwen3.5-4b,lora,with_rag,"What is the name for the adventure in ""Tunnels and Trolls"", a game designed by Ken St. Andre?",Arena of Khazan,Crusaders of Khazan
+5ac23ff0554299636651994d,qwen3.5-4b,lora,with_rag,"When was Poison's album ""Shut Up, Make Love"" released?",2000,unknown
+5ae4a3265542995ad6573de5,qwen3.5-4b,lora,with_rag,"Hayden is a singer-songwriter from Canada, but where does Buck-Tick hail from?","Fujioka, Gunma","Fujioka, Gunma"
+5ae0361155429925eb1afc2c,qwen3.5-4b,lora,with_rag,Which  French ace pilot and adventurer fly L'Oiseau Blanc,Charles Eugène,Charles Nungesser and François Coli
+5abc0a5d5542993f40c73c64,qwen3.5-4b,lora,with_rag,Are Freakonomics and In the Realm of the Hackers both American documentaries?,no,no
+5a7cc50e554299452d57ba3e,qwen3.5-4b,lora,with_rag,"Which band, Letters to Cleo or Screaming Trees, had more members?",Letters to Cleo,unknown
+5abf63f15542997ec76fd3ea,qwen3.5-4b,lora,with_rag,Alexander Kerensky was defeated and destroyed by the Bolsheviks in the course of a civil war that ended when ?,October 1922,1923
+5a8ef2a75542995a26add583,qwen3.5-4b,lora,with_rag,Seven Brief Lessons on Physics was written by an Italian physicist that has worked in France since what year?,2000,2000
+5a80721b554299485f5985ef,qwen3.5-4b,lora,with_rag,"The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?",World War II,unknown
+5ab51dae5542991779162d82,qwen3.5-4b,lora,with_rag,Are both Elko Regional Airport and Gerald R. Ford International Airport located in Michigan?,no,no
+5a7571135542992d0ec05f98,qwen3.5-4b,lora,with_rag,Ralph Hefferline was a psychology professor at a university that is located in what city?,New York City,New York City
+5a7a0e1e5542990783324e1a,qwen3.5-4b,lora,with_rag,Which dog's ancestors include Gordon and Irish Setters: the Manchester Terrier or the Scotch Collie?,Scotch Collie,Scotch Collie
+5a74106b55429979e288289e,qwen3.5-4b,lora,with_rag,Where is the company that Sachin Warrier worked for as a software engineer headquartered? ,Mumbai,Mumbai
+5a79311755429970f5fffe67,qwen3.5-4b,lora,with_rag,"A Japanese manga series based on a 16 year old high school student Ichitaka Seto, is written and illustrated by someone born in what year?",1962,unknown
+5ab2d3df554299194fa9352c,qwen3.5-4b,lora,with_rag,The battle in which Giuseppe Arimondi lost his life secured what for Ethiopia?,sovereignty,Ethiopian sovereignty
+5a760ab65542994ccc918697,qwen3.5-4b,lora,with_rag,Alfred Balk served as the secretary of the Committee on the Employment of Minority Groups in the News Media under which United States Vice President?,Nelson Rockefeller,Nelson Rockefeller
+5a7d54165542995f4f402256,qwen3.5-4b,lora,with_rag,"A medieval fortress in Dirleton, East Lothian, Scotland borders on the south side of what coastal area?",Yellowcraig,Dirleton
+5ab859a955429934fafe6d7b,qwen3.5-4b,lora,with_rag,Who is the writer of this song that was inspired by words on a tombstone and was the first track on the box set Back to Mono?,Phil Spector,Phil Spector
+5add61d65542995b365fab21,qwen3.5-4b,lora,with_rag,What type of forum did a former Soviet statesman initiate?,Organizations could come together to address global issues,unknown
+5a8e068b5542995085b37384,qwen3.5-4b,lora,with_rag,Are Ferocactus and Silene both types of plant?,yes,yes
+5abbf698554299114383a0b5,qwen3.5-4b,lora,with_rag,Which British first-generation jet-powered medium bomber was used in the South West Pacific theatre of World War II?,English Electric Canberra,unknown
+5a8e1027554299653c1aa15f,qwen3.5-4b,lora,with_rag,Which year and which conference was the 14th season for this conference as part of the NCAA Division that the Colorado Buffaloes played in with a record of 2-6 in conference play?,2009 Big 12 Conference,unknown
+5ab84bf555429916710eb01f,qwen3.5-4b,lora,with_rag,In 1991 Euromarché was bought by a chain that operated how any hypermarkets at the end of 2016?,"1,462","1,462"
+5a77724455429972597f153e,qwen3.5-4b,lora,with_rag,What race track in the midwest hosts a 500 mile race eavery May?,Indianapolis Motor Speedway,unknown
+5a87c13f5542996e4f30890c,qwen3.5-4b,lora,with_rag,"In what city did the ""Prince of tenors"" star in a film based on an opera by Giacomo Puccini?",Rome,Rome
+5ab96ab755429970cfb8eacd,qwen3.5-4b,lora,with_rag,"Ellie Goulding worked with what other writers on her third studio album, Delirium?","Max Martin, Savan Kotecha and Ilya Salmanzadeh","Max Martin, Savan Kotecha and Ilya Salmanzadeh"
+5a8a43eb5542996c9b8d5e82,qwen3.5-4b,lora,with_rag,Which Australian city founded in 1838 contains a boarding school opened by a Prime Minister of Australia and named after a school in London of the same name.,"Marion, South Australia",Adelaide
+5ae73acb5542991e8301cc07,qwen3.5-4b,lora,with_rag,D1NZ is a series based on what oversteering technique?,Drifting,Drifting
+5a7320565542991f9a20c61d,qwen3.5-4b,lora,with_rag,who is younger Keith Bostic or Jerry Glanville ?,Keith Bostic,Jerry Glanville
+5ae32e125542991a06ce9946,qwen3.5-4b,lora,with_rag,"According to the 2001 census, what was the population of the city in which Kirton End is located?","35,124",unknown
+5adc53f75542996e6852530a,qwen3.5-4b,lora,with_rag,Are both Cypress and Ajuga genera?,no,yes
+5a8b20335542996c9b8d5fb3,qwen3.5-4b,lora,with_rag,What distinction is held by the former NBA player who was a member of the Charlotte Hornets during their 1992-93 season and was head coach for the WNBA team Charlotte Sting?,shortest player ever to play in the National Basketball Association,He is best known for his ten seasons with the Charlotte Hornets.
+5a85fb085542994775f606de,qwen3.5-4b,lora,with_rag,What is the name of the executive producer of the film that has a score composed by Jerry Goldsmith?,Ronald Shusett,Steven Spielberg
+5a7be2595542997c3ec972ac,qwen3.5-4b,lora,with_rag,"Who was born earlier, Emma Bull or Virginia Woolf?",Adeline Virginia Woolf,Virginia Woolf
+5a77152355429966f1a36c2e,qwen3.5-4b,lora,with_rag,What was the Roud Folk Song Index of the nursery rhyme inspiring What Are Little Girls Made Of?,821,unknown
+5a8f4c8d554299458435d5a3,qwen3.5-4b,lora,with_rag,Scott Parkin has been a vocal critic of Exxonmobil and another corporation that has operations in how many countries ?,more than 70 countries,70
+5a80840f554299485f59863b,qwen3.5-4b,lora,with_rag,What WB supernatrual drama series was Jawbreaker star Rose Mcgowan best known for being in?,Charmed,Charmed
+5a8361b65542992ef85e22a0,qwen3.5-4b,lora,with_rag,Vince Phillips held a junior welterweight title by an organization recognized by what larger Hall of Fame?,International Boxing Hall of Fame,International Boxing Hall of Fame
+5ae7ba7a5542993210983f12,qwen3.5-4b,lora,with_rag,"What is the name of the singer who's song was released as the lead single from the album ""Confessions"", and that had popular song stuck behind for eight consecutive weeks?",Usher,unknown
+5ac2acff55429921a00ab02b,qwen3.5-4b,lora,with_rag,who is the younger brother of The episode guest stars of The Hard Easy ,Bill Murray,unknown
+5aba7cfe554299232ef4a2fd,qwen3.5-4b,lora,with_rag,The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons?,Carabao Cup,Carabao Cup
+5ae5aba0554299546bf82f17,qwen3.5-4b,lora,with_rag,"Which of Tara Strong major voice role in animated series is an American animated television series based on the DC Comics fictional superhero team, the ""Teen Titans""?",Teen Titans Go!,Teen Titans
+5ae1f4cb554299234fd0436d,qwen3.5-4b,lora,with_rag,What is the inhabitant of the city where  122nd SS-Standarte was formed in2014,"276,170 inhabitants",unknown
+5ae7e1fc55429952e35ea9cc,qwen3.5-4b,lora,with_rag,What color clothing do people of the Netherlands wear during Oranjegekte or to celebrate the national holiday Koningsdag? ,orange,orange
+5ae37c765542992f92d822d4,qwen3.5-4b,lora,with_rag,"What was the name of the 1996 loose adaptation of William Shakespeare's ""Romeo & Juliet"" written by James Gunn?",Tromeo and Juliet,Tromeo and Juliet
+5ae33c4d5542992f92d82262,qwen3.5-4b,lora,with_rag,Robert Suettinger was the national intelligence officer under which former Governor of Arkansas?,William Jefferson Clinton,Bill Clinton
+5a77cb335542997042120b3a,qwen3.5-4b,lora,with_rag,What American professional Hawaiian surfer born 18 October 1992 won the Rip Curl Pro Portugal?,John John Florence,John John Florence
+5a8979f4554299669944a52e,qwen3.5-4b,lora,with_rag,What is the middle name of the actress who plays Bobbi Bacha in Suburban Madness?,Ann,Ann
+5a713ea95542994082a3e6e4,qwen3.5-4b,lora,with_rag,Alvaro Mexia had a diplomatic mission with which tribe of indigenous people?,Apalachees,Ais
+5a78bd9b554299078472774a,qwen3.5-4b,lora,with_rag,What nationality were social anthropologists Alfred Gell and Edmund Leach?,British,British
+5a7625e8554299109176e66a,qwen3.5-4b,lora,with_rag,In which year was the King who made the 1925 Birthday Honours born?,1865,1865
+5ae2dd2055429928c423950d,qwen3.5-4b,lora,with_rag,"What is the county seat of the county where East Lempster, New Hampshire is located?",Newport,Lempster
+5abdf12255429976d4830a2f,qwen3.5-4b,lora,with_rag,The Album Against the Wind was the 11th Album of a Rock singer Robert C Seger born may 6 1945. What was the Rock singers stage name ?,Bob Seger,Bob Seger
+5a88658955429938390d3f47,qwen3.5-4b,lora,with_rag,Rostker v. Goldberg held that the practice of what way of filling armed forces vacancies was consitutional?,Conscription,requiring only men to register for the draft
+5a86ebac55429960ec39b6d6,qwen3.5-4b,lora,with_rag,"Handi-Snacks are a snack food product line sold by what American multinational confectionery, food, and beverage company that is based in Illinois?","Mondelez International, Inc.",Mondelez International
+5aba5d2e55429901930fa799,qwen3.5-4b,lora,with_rag,"What was the name of a woman from the book titled ""Their Lives: The Women Targeted by the Clinton Machine "" and was also a former white house intern?",Monica Lewinsky,Monica Lewinsky
+5ae5736e5542990ba0bbb2b3,qwen3.5-4b,lora,with_rag,"When was the American lawyer, lobbyist and political consultant who was a senior member of the presidential campaign of Donald Trump born?","April 1, 1949","April 1, 1949"
+5ae005b555429942ec259bec,qwen3.5-4b,lora,with_rag,"In what year was the novel that Lourenço Mutarelli based ""Nina"" on based first published?",1866,1866
+5a7759fc5542993569682d60,qwen3.5-4b,lora,with_rag,Where are Teide National Park and Garajonay National Park located?,"Canary Islands, Spain","Teide National Park is located in Tenerife (Canary Islands, Spain), and Garajonay National Park is located in the center and north of the island of La Gomera, one of the Canary Islands (Spain)."
+5a835478554299123d8c20ed,qwen3.5-4b,lora,with_rag,How many copies of Roald Dahl's variation on a popular anecdote sold?,250 million,unknown
+5aba749055429901930fa7d8,qwen3.5-4b,lora,with_rag,What occupation do Chris Menges and Aram Avakian share?,director,film director
+5abfb3425542990832d3a1c0,qwen3.5-4b,lora,with_rag,Andrew Jaspan was the co-founder of what not-for-profit media outlet?,The Conversation,The Conversation
+5ac3165c5542995ef918c10a,qwen3.5-4b,lora,with_rag,Which American film director hosted the 18th Independent Spirit Awards in 2002?,John Waters,John Waters
+5ae53b545542990ba0bbb23c,qwen3.5-4b,lora,with_rag,Where does the hotel and casino located in which Bill Cosby's third album was recorded?,Las Vegas Strip in Paradise,Las Vegas
+5ae224da554299234fd043ee,qwen3.5-4b,lora,with_rag,Do the drinks Gibson and Zurracapote both contain gin?,no,no
+5ae2b770554299495565db0f,qwen3.5-4b,lora,with_rag,"In what month is the annual documentary film festival, that is presented by the fortnightly published British journal of literary essays, held? ",March and April,March and April
+5a80b3a9554299485f5986cc,qwen3.5-4b,lora,with_rag,Tysons Galleria is located in what county?,Fairfax County,Fairfax County
+5a8e0a005542995085b373a1,qwen3.5-4b,lora,with_rag,Bordan Tkachuk was the CEO of a company that provides what sort of products?,IT products and services,IT products and services
+5ac1b8ee5542994d76dccedc,qwen3.5-4b,lora,with_rag,"Which filmmaker was known for animation, Lev Yilmaz or Pamela B. Green?",Levni Yilmaz,Lev Yilmaz
+5adccd795542990d50227d2c,qwen3.5-4b,lora,with_rag,In which city is the ambassador of the Rabat-Salé-Kénitra administrative region to China based?,Beijing,Beijing
+5a84c4135542994c784dda31,qwen3.5-4b,lora,with_rag,Are Yingkou and Fuding the same level of city?,no,no
