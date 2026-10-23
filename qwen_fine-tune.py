@@ -15,7 +15,7 @@ from pathlib import Path
 # In[ ]:
 
 
-MODEL = "Qwen/Qwen3.8-27B"
+MODEL = "Qwen/Qwen3.5-27B"
 n_samples = 100
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"train[:{n_samples}]")
 SEED = 67
@@ -122,7 +122,7 @@ model.print_trainable_parameters()
 
 
 training_conf = SFTConfig(
-    output_dir=str(output_dir / "qwen3.8-27b"),
+    output_dir=str(output_dir / "qwen3.5-27b"),
     per_device_train_batch_size=1,
     per_device_eval_batch_size=1,
     gradient_accumulation_steps=4,
@@ -166,7 +166,7 @@ after_metrics = trainer.evaluate()
 
 
 
-adapter_dir = output_dir / "qwen3.8-27b"
+adapter_dir = output_dir / "qwen3.5-27b"
 
 model.save_pretrained(adapter_dir)
 tokenizer.save_pretrained(adapter_dir)

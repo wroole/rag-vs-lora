@@ -1,0 +1,9 @@
+﻿model,variant,use_rag,em,f1,unknown,questions
+gemma3-27b,base,with_rag,39.0,45.03,38.0,100
+gemma3-27b,base,without_rag,29.0,34.5,14.0,100
+gemma3-27b,lora,with_rag,35.0,41.99,40.0,100
+gemma3-27b,lora,without_rag,29.0,33.17,16.0,100
+qwen3.8-27b,base,with_rag,33.0,41.07,47.0,100
+qwen3.8-27b,base,without_rag,16.0,21.49,57.0,100
+qwen3.8-27b,lora,with_rag,32.0,40.07,47.0,100
+qwen3.8-27b,lora,without_rag,15.0,21.56,58.0,100

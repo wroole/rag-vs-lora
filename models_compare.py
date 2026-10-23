@@ -25,9 +25,9 @@ MODELS = [
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.8-27b",
-        "model_id": "Qwen/Qwen3.8-27B",
-        "adapter_dir": Path("LoRa_adapters/qwen3.8-27b"),
+        "name": "qwen3.5-27b",
+        "model_id": "Qwen/Qwen3.5-27B",
+        "adapter_dir": Path("LoRa_adapters/qwen3.5-27b"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
