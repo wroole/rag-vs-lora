@@ -193,3 +193,48 @@ def save_results_to_csv(results, output):
             writer.writeheader()
         writer.writerows(results)
 
+
+# In[ ]:
+
+
+output = result_dir / "answers.csv"
+for model_config in MODELS:
+    model, tokenizer = load_model(model_config)
+    for use_lora in [False, True]:
+        if use_lora:
+            model = PeftModel.from_pretrained(model, model_config["adapter_dir"], is_trainable=False)
+            model.eval()
+        for rag_mode in ["without_rag", *top_k, "correct"]:
+            use_rag = rag_mode != "without_rag"
+            examples = prepared_data[rag_mode] if use_rag else prepared_data["correct"]
+            for i, example in enumerate(prepared_data):
+                prompt = build_prompt(
+                    question=example["question"],
+                    selected_texts=example["selected_texts"] if use_rag else None,
+                )
+                answer = generate_answer(
+                    model=model,
+                    tokenizer=tokenizer,
+                    model_config=model_config,
+                    prompt=prompt
+                )
+                save_results_to_csv(
+                    [
+                        {
+                            "id": example["id"],
+                            "model": model_config["name"],
+                            "variant": "lora" if use_lora else "base",
+                            "use_rag": "with_rag" if use_rag else "without_rag",
+                            "question": example["question"],
+                            "correct_answer": example["answer"],
+                            "prediction": answer,
+                        }
+                    ],
+                    output,
+                )
+                print(f"Processed {i + 1}/{len(prepared_data)} samples for model {model_config['name']} {'with LoRA' if use_lora else 'base'} and {'RAG' if use_rag else 'no RAG'}")
+
+    del model, tokenizer
+    gc.collect()
+    torch.cuda.empty_cache()
+
