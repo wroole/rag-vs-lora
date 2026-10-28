@@ -173,8 +173,8 @@ for model_config in MODELS:
                     output,
                 )
                 print(f"Processed {i + 1}/{n_samples} samples for model {model_config['name']} {lora['name']}, epoch {epoch}")
-        model = model.unload()
-        model.eval()
+            model = model.unload()
+            model.eval()
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
