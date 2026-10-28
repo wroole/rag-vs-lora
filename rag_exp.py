@@ -19,15 +19,15 @@ import pandas as pd
 
 MODELS = [
     {
-        "name": "gemma3-4b",
-        "model_id": "google/gemma-3-4b-it",
-        "adapter_dir": Path("LoRa_adapters/gemma3-4b"),
+        "name": "gemma3-27b",
+        "model_id": "google/gemma-3-27b-it",
+        "adapter_dir": Path("LoRa_adapters/gemma3-27b"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.5-4b",
-        "model_id": "Qwen/Qwen3.5-4B",
-        "adapter_dir": Path("LoRa_adapters/qwen3.5-4b"),
+        "name": "qwen3.5-27b",
+        "model_id": "Qwen/Qwen3.5-27B",
+        "adapter_dir": Path("LoRa_adapters/qwen3.5-27b"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -45,7 +45,7 @@ top_k = [2,3,5]
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results_4b/rag_exp")
+result_dir = Path("results_27b/rag_exp")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
@@ -237,7 +237,7 @@ for model_config in MODELS:
                     ],
                     output,
                 )
-                print(f"Processed {i + 1}/{len(prepared_data)} samples for model {model_config['name']} {'with LoRA' if use_lora else 'base'} and {'RAG' if use_rag else 'no RAG'}")
+                print(f"Processed {i + 1}/{n_samples} samples for model {model_config['name']} {'with LoRA' if use_lora else 'base'} and {rag_mode} top_k")
 
     del model, tokenizer
     gc.collect()
