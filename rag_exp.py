@@ -40,7 +40,7 @@ quantization_config = BitsAndBytesConfig(
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "nomic-embed-text:v1.5"
-client = Client(host="http://localhost:11434")
+client = Client(host="http://localhost:11435")
 top_k = [2,3,5]
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
@@ -55,27 +55,32 @@ result_dir.mkdir(exist_ok=True, parents=True)
 prepared_data = {}
 for k in top_k:
     prepared_data[k] = []
-    for i, sample in enumerate(data):
-        question = sample["question"]
-        texts = []
-        for title, sentences in zip(sample["context"]["title"], sample["context"]["sentences"]):
-            texts.append(title + "\n" + " ".join(sentences))
-        document_response = client.embed(
-            model=embed_model,
-            input=["search_document: " + text for text in texts],
-            truncate=False,
-        )
-        question_response = client.embed(
-            model=embed_model,
-            input="search_query: " + question,
-            truncate=False,
-        )
-        document_vectors = np.array(document_response.embeddings)
-        question_vector = np.array(question_response.embeddings[0])
-        scores = document_vectors @ question_vector
-        top_indices = np.argsort(scores)[::-1][:k]
-        selected_texts = [texts[i] for i in top_indices]
-        selected_titles = [sample["context"]["title"][i] for i in top_indices]
+for i, sample in enumerate(data):
+    question = sample["question"]
+    texts = []
+    for title, sentences in zip(sample["context"]["title"], sample["context"]["sentences"]):
+        texts.append(title + "\n" + " ".join(sentences))
+    document_response = client.embed(
+        model=embed_model,
+        input=["search_document: " + text for text in texts],
+        truncate=False,
+    )
+    question_response = client.embed(
+        model=embed_model,
+        input="search_query: " + question,
+        truncate=False,
+    )
+    document_vectors = np.array(document_response.embeddings)
+    question_vector = np.array(question_response.embeddings[0])
+    scores = document_vectors @ question_vector
+    ranked_indices = np.argsort(scores)[::-1]
+    for k in top_k:
+        top_indices = ranked_indices[:k]
+        selected_texts = [texts[index] for index in top_indices]
+        selected_titles = [
+            sample["context"]["title"][index]
+            for index in top_indices
+        ]
         prepared_data[k].append(
             {
                 "id": sample["id"],
@@ -85,7 +90,7 @@ for k in top_k:
                 "selected_titles": selected_titles,
             }
         )
-        print(f"K={k}, {i + 1}/{n_samples} samples processed")
+    print(f"{i + 1}/{n_samples} samples processed")
 prepared_data["correct"] = []
 for i, sample in enumerate(data):
     question = sample["question"]
@@ -207,7 +212,7 @@ for model_config in MODELS:
         for rag_mode in ["without_rag", *top_k, "correct"]:
             use_rag = rag_mode != "without_rag"
             examples = prepared_data[rag_mode] if use_rag else prepared_data["correct"]
-            for i, example in enumerate(prepared_data):
+            for i, example in enumerate(examples):
                 prompt = build_prompt(
                     question=example["question"],
                     selected_texts=example["selected_texts"] if use_rag else None,
@@ -224,7 +229,7 @@ for model_config in MODELS:
                             "id": example["id"],
                             "model": model_config["name"],
                             "variant": "lora" if use_lora else "base",
-                            "use_rag": "with_rag" if use_rag else "without_rag",
+                            "rag_mode": rag_mode,
                             "question": example["question"],
                             "correct_answer": example["answer"],
                             "prediction": answer,

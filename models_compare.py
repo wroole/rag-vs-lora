@@ -40,7 +40,7 @@ quantization_config = BitsAndBytesConfig(
 n_samples = 100
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "nomic-embed-text:v1.5"
-client = Client(host="http://localhost:11434")
+client = Client(host="http://localhost:11435")
 top_k = 3
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
