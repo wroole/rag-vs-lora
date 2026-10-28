@@ -16,15 +16,15 @@ from peft import PeftModel
 
 MODELS = [
     {
-        "name": "gemma3-4b",
-        "model_id": "google/gemma-3-4b-it",
-        "adapter_dir": Path("LoRa_adapters/exp/gemma3-4b"),
+        "name": "gemma3-27b",
+        "model_id": "google/gemma-3-27b-it",
+        "adapter_dir": Path("LoRa_adapters/exp/gemma3-27b"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.5-4b",
-        "model_id": "Qwen/Qwen3.5-4B",
-        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-4b"),
+        "name": "qwen3.5-27b",
+        "model_id": "Qwen/Qwen3.5-27B",
+        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27b"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -46,7 +46,7 @@ data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_s
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results_4b/lora_exp")
+result_dir = Path("results_27b/lora_exp")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
