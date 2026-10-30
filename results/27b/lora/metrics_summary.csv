@@ -14,3 +14,15 @@ gemma3-27b,r8_lr2e-4,checkpoint-600,25.1,35.12,1.9,1000
 gemma3-27b,r8_lr5e-5,checkpoint-200,26.0,35.01,5.6,1000
 gemma3-27b,r8_lr5e-5,checkpoint-400,25.2,33.37,9.0,1000
 gemma3-27b,r8_lr5e-5,checkpoint-600,24.5,32.83,9.3,1000
+qwen3.5-27b,r16_lr1e-4,checkpoint-200,24.4,33.22,0.1,1000
+qwen3.5-27b,r16_lr1e-4,checkpoint-400,25.1,33.7,0.2,1000
+qwen3.5-27b,r16_lr1e-4,checkpoint-600,25.2,33.89,0.2,1000
+qwen3.5-27b,r32_lr1e-4,checkpoint-200,25.4,33.77,0.0,1000
+qwen3.5-27b,r32_lr1e-4,checkpoint-400,25.1,33.04,0.1,1000
+qwen3.5-27b,r32_lr1e-4,checkpoint-600,24.9,32.97,0.1,1000
+qwen3.5-27b,r8_lr1e-4,checkpoint-200,25.1,32.76,2.2,1000
+qwen3.5-27b,r8_lr1e-4,checkpoint-400,24.6,32.61,0.4,1000
+qwen3.5-27b,r8_lr1e-4,checkpoint-600,25.1,33.0,0.7,1000
+qwen3.5-27b,r8_lr2e-4,checkpoint-200,23.9,32.07,1.6,1000
+qwen3.5-27b,r8_lr2e-4,checkpoint-400,23.0,31.55,0.1,1000
+qwen3.5-27b,r8_lr2e-4,checkpoint-600,23.5,31.76,0.2,1000

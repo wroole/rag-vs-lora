@@ -21,13 +21,13 @@ MODELS = [
     {
         "name": "gemma3-27b",
         "model_id": "google/gemma-3-27b-it",
-        "adapter_dir": Path("LoRa_adapters/gemma3-27b"),
+        "adapter_dir": Path("LoRa_adapters/exp/gemma3-27b/r8_lr2e-4/checkpoint-200"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
         "name": "qwen3.5-27b",
         "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("LoRa_adapters/qwen3.5-27b"),
+        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27B/r16_lr1e-4/checkpoint-600"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]

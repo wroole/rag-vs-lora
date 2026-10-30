@@ -23,11 +23,7 @@ MODELS = [
     },
 ]
 LORA_ADAPTERS = [
-    {"name": "r8_lr1e-4", "r": 8, "learning_rate": 1e-4},
-    {"name": "r16_lr1e-4", "r": 16, "learning_rate": 1e-4},
-    {"name": "r32_lr1e-4", "r": 32, "learning_rate": 1e-4},
-    {"name": "r8_lr5e-5", "r": 8, "learning_rate": 5e-5},
-    {"name": "r8_lr2e-4", "r": 8, "learning_rate": 2e-4},
+    {"name": "r8_lr5e-5", "r": 8, "learning_rate": 5e-5}
 ]
 quantization_config = BitsAndBytesConfig(
     load_in_4bit=True,

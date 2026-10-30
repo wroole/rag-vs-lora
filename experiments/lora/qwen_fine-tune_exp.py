@@ -17,7 +17,7 @@ from pathlib import Path
 
 MODEL = "Qwen/Qwen3.5-27B"
 experiments = [
-    {"name": "r8_lr2e-4", "r": 8, "learning_rate": 2e-4},
+    {"name": "r8_lr5e-5", "r": 8, "learning_rate": 5e-5},
 ]
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"train[:{n_samples}]")
