@@ -10,8 +10,8 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 from urllib.request import urlretrieve
-urlretrieve("https://raw.githubusercontent.com/hotpotqa/hotpot/master/hotpot_evaluate_v1.py", "analysis/hotpot_evaluate_v1.py")
-from analysis.hotpot_evaluate_v1 import normalize_answer, exact_match_score, f1_score
+urlretrieve("https://raw.githubusercontent.com/hotpotqa/hotpot/master/hotpot_evaluate_v1.py", "experiments/data/hotpot_evaluate_v1.py")
+from hotpot_evaluate_v1 import normalize_answer, exact_match_score, f1_score
 import os
 
 

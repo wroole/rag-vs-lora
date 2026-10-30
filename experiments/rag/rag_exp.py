@@ -27,7 +27,7 @@ MODELS = [
     {
         "name": "qwen3.5-27b",
         "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27B/r16_lr1e-4/checkpoint-600"),
+        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]

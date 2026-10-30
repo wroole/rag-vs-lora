@@ -154,4 +154,3 @@ for i in experiments:
     gc.collect()
     torch.cuda.empty_cache()
     print(f"Finished experiment: {i['name']}.")
-
