@@ -19,15 +19,9 @@ import pandas as pd
 
 MODELS = [
     {
-        "name": "gemma3-4b",
-        "model_id": "google/gemma-3-4b-it",
-        "adapter_dir": Path("LoRa_adapters/exp/gemma3-4b/r8_lr1e-4/checkpoint-600"),
-        "model_class": Gemma3ForConditionalGeneration,
-    },
-    {
-        "name": "qwen3.5-4b",
-        "model_id": "Qwen/Qwen3.5-4B",
-        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-4B/r32_lr1e-4/checkpoint-400"),
+        "name": "qwen3.5-27b",
+        "model_id": "Qwen/Qwen3.5-27B",
+        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -41,11 +35,11 @@ n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "nomic-embed-text:v1.5"
 client = Client(host="http://localhost:11435")
-top_k = [2,3,5]
+top_k = [3,5]
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results/4b/rag")
+result_dir = Path("results/27b/rag")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
@@ -205,11 +199,11 @@ def save_results_to_csv(results, output):
 output = result_dir / "answers.csv"
 for model_config in MODELS:
     model, tokenizer = load_model(model_config)
-    for use_lora in [False, True]:
+    for use_lora in [True]:
         if use_lora:
             model = PeftModel.from_pretrained(model, model_config["adapter_dir"], is_trainable=False)
             model.eval()
-        for rag_mode in ["without_rag", *top_k, "correct"]:
+        for rag_mode in [*top_k, "correct"]:
             use_rag = rag_mode != "without_rag"
             examples = prepared_data[rag_mode] if use_rag else prepared_data["correct"]
             for i, example in enumerate(examples):
