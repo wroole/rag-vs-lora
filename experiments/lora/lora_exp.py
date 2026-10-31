@@ -16,14 +16,24 @@ from peft import PeftModel
 
 MODELS = [
     {
-        "name": "qwen3.5-27b",
-        "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27B"),
+        "name": "gemma3-4b",
+        "model_id": "google/gemma-3-4b-it",
+        "adapter_dir": Path("LoRa_adapters/exp/gemma3-4b"),
+        "model_class": Gemma3ForConditionalGeneration,
+    },
+    {
+        "name": "qwen3.5-4b",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-4B"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
 LORA_ADAPTERS = [
-    {"name": "r8_lr5e-5", "r": 8, "learning_rate": 5e-5}
+    {"name": "r8_lr1e-4", "r": 8, "learning_rate": 1e-4},
+    {"name": "r16_lr1e-4", "r": 16, "learning_rate": 1e-4},
+    {"name": "r32_lr1e-4", "r": 32, "learning_rate": 1e-4},
+    {"name": "r8_lr5e-5", "r": 8, "learning_rate": 5e-5},
+    {"name": "r8_lr2e-4", "r": 8, "learning_rate": 2e-4},
 ]
 quantization_config = BitsAndBytesConfig(
     load_in_4bit=True,
@@ -36,7 +46,7 @@ data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_s
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results/27b/lora")
+result_dir = Path("results/4b/lora")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 

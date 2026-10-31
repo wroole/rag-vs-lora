@@ -19,15 +19,15 @@ import pandas as pd
 
 MODELS = [
     {
-        "name": "gemma3-27b",
-        "model_id": "google/gemma-3-27b-it",
-        "adapter_dir": Path("LoRa_adapters/exp/gemma3-27b/r8_lr2e-4/checkpoint-200"),
+        "name": "gemma3-4b",
+        "model_id": "google/gemma-3-4b-it",
+        "adapter_dir": Path("LoRa_adapters/exp/gemma3-4b/r8_lr2e-4/checkpoint-200"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.5-27b",
-        "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
+        "name": "qwen3.5-4b",
+        "model_id": "Qwen/Qwen3.5-4B",
+        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-4B/r8_lr5e-5/checkpoint-600"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -45,7 +45,7 @@ top_k = [2,3,5]
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results/27b/rag")
+result_dir = Path("results/4b/rag")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 

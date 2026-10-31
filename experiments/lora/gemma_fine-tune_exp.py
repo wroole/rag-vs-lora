@@ -15,7 +15,7 @@ from pathlib import Path
 # In[ ]:
 
 
-MODEL = "google/gemma-3-27b-it"
+MODEL = "google/gemma-3-4b-it"
 experiments = [
     {"name": "r8_lr1e-4", "r": 8, "learning_rate": 1e-4},
     {"name": "r16_lr1e-4", "r": 16, "learning_rate": 1e-4},
@@ -123,7 +123,7 @@ for i in experiments:
     model = get_peft_model(model, lora_config)
     model.print_trainable_parameters()
     training_conf = SFTConfig(
-        output_dir=str(output_dir / "gemma3-27b" / i["name"]),
+        output_dir=str(output_dir / "gemma3-4b" / i["name"]),
         per_device_train_batch_size=1,
         per_device_eval_batch_size=1,
         gradient_accumulation_steps=4,
@@ -148,7 +148,7 @@ for i in experiments:
         processing_class=tokenizer
     )
     trainer.train()
-    adapter_dir = output_dir / "gemma3-27b" / i["name"]
+    adapter_dir = output_dir / "gemma3-4b" / i["name"]
     model.save_pretrained(adapter_dir)
     tokenizer.save_pretrained(adapter_dir)
     del trainer, model
