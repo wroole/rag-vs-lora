@@ -21,7 +21,7 @@ EMBED_MODELS = [
 ]
 TOP_K = [2,3,5]
 n_samples = 1000
-client = Client(host="http://localhost:11435")
+client = Client(host="http://localhost:11434")
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 result_dir = Path("../../results/embedding")
 result_dir.mkdir(parents=True, exist_ok=True)

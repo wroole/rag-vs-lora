@@ -1,0 +1,10 @@
+﻿model,k,document_time_ms,question_time_ms,load_time_ms,model_vram_mib,recall,all_support,questions
+embeddinggemma:300m,5,180.12,76.47,112.89,1056.84,92.05,84.8,1000
+qwen3-embedding:0.6b,5,166.32,62.68,107.16,5963.25,86.35,73.6,1000
+embeddinggemma:300m,3,180.12,76.47,112.89,1056.84,84.7,70.7,1000
+nomic-embed-text:v1.5,5,119.9,522.73,33.18,567.57,80.45,64.3,1000
+qwen3-embedding:0.6b,3,166.32,62.68,107.16,5963.25,77.5,57.8,1000
+embeddinggemma:300m,2,180.12,76.47,112.89,1056.84,75.55,54.0,1000
+qwen3-embedding:0.6b,2,166.32,62.68,107.16,5963.25,69.4,43.5,1000
+nomic-embed-text:v1.5,3,119.9,522.73,33.18,567.57,66.2,42.6,1000
+nomic-embed-text:v1.5,2,119.9,522.73,33.18,567.57,53.35,24.5,1000
