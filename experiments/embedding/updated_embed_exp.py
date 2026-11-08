@@ -21,25 +21,25 @@ MODELS = [
     {
         "name": "gemma3-27b",
         "model_id": "google/gemma-3-27b-it",
-        "adapter_dir": Path("../../LoRa_adapters/gemma3-27b/r8_lr2e-4/checkpoint-200"),
+        "adapter_dir": Path("../../LoRa_adapters/exp/gemma3-27b/r8_lr2e-4/checkpoint-200"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
         "name": "qwen3.5-27b",
         "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("../../LoRa_adapters/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
+        "adapter_dir": Path("../../LoRa_adapters/exp/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
     {
         "name": "gemma3-4b",
         "model_id": "google/gemma-3-4b-it",
-        "adapter_dir": Path("../../LoRa_adapters/gemma3-4b/r8_lr1e-4/checkpoint-600"),
+        "adapter_dir": Path("../../LoRa_adapters/exp/gemma3-4b/r8_lr1e-4/checkpoint-600"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
         "name": "qwen3.5-4b",
         "model_id": "Qwen/Qwen3.5-4B",
-        "adapter_dir": Path("../../LoRa_adapters/qwen3.5-4B/r32_lr1e-4/checkpoint-400"),
+        "adapter_dir": Path("../../LoRa_adapters/exp/qwen3.5-4B/r32_lr1e-4/checkpoint-400"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
