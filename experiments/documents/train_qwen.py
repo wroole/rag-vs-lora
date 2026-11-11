@@ -17,7 +17,7 @@ from pathlib import Path
 
 MODEL = "Qwen/Qwen3.5-4B"
 name = "qwen3.5-4b"
-r = 16
+r = 32
 lr = 1e-4
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"validation[:{n_samples}]",)
@@ -29,7 +29,7 @@ output_dir = Path("../../LoRa_adapters/document/")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
-# In[25]:
+# In[ ]:
 
 
 def prepare_data(sample):
@@ -41,6 +41,19 @@ def prepare_data(sample):
         text = " ".join(sentences).strip()
         documents.append(title + "\n" + text)
     return documents
+
+def prepare_correct_data(sample):
+    supporting_titles = set(sample["supporting_facts"]["title"])
+    documents = []
+    for title, sentences in zip(
+        sample["context"]["title"],
+        sample["context"]["sentences"]
+    ):
+        if title in supporting_titles:
+            text = " ".join(sentences).strip()
+            documents.append(title + "\n" + text)
+    return documents
+
 
 texts = []
 
@@ -78,7 +91,7 @@ model = Qwen3_5ForConditionalGeneration.from_pretrained(
     device_map="auto",
 )
 model.config.use_cache = False
-model = prepare_model_for_kbit_training(model, gradient_checkpointing=False)
+model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
 lora_config = LoraConfig(
     r=r,
     lora_alpha=2 * r,
@@ -95,9 +108,9 @@ model = get_peft_model(model, lora_config)
 model.print_trainable_parameters()
 training_conf = SFTConfig(
     output_dir=str(adapter_dir),
-    per_device_train_batch_size=8,
-    gradient_accumulation_steps=1,
-    gradient_checkpointing=False,
+    per_device_train_batch_size=4,
+    gradient_accumulation_steps=2,
+    gradient_checkpointing=True,
     learning_rate=lr,
     num_train_epochs=3,
     max_steps=-1,

@@ -12,7 +12,7 @@ from trl import SFTTrainer, SFTConfig
 from pathlib import Path
 
 
-# In[24]:
+# In[ ]:
 
 
 MODEL = "google/gemma-3-4b-it"
@@ -29,7 +29,7 @@ output_dir = Path("../../LoRa_adapters/document/")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
-# In[25]:
+# In[ ]:
 
 
 def prepare_data(sample):
@@ -40,6 +40,18 @@ def prepare_data(sample):
     ):
         text = " ".join(sentences).strip()
         documents.append(title + "\n" + text)
+    return documents
+
+def prepare_correct_data(sample):
+    supporting_titles = set(sample["supporting_facts"]["title"])
+    documents = []
+    for title, sentences in zip(
+        sample["context"]["title"],
+        sample["context"]["sentences"]
+    ):
+        if title in supporting_titles:
+            text = " ".join(sentences).strip()
+            documents.append(title + "\n" + text)
     return documents
 
 texts = []
