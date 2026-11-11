@@ -78,7 +78,7 @@ model = Gemma3ForConditionalGeneration.from_pretrained(
     device_map="auto",
 )
 model.config.use_cache = False
-model = prepare_model_for_kbit_training(model)
+model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=False)
 lora_config = LoraConfig(
     r=r,
     lora_alpha=2 * r,
@@ -94,9 +94,9 @@ model = get_peft_model(model, lora_config)
 model.print_trainable_parameters()
 training_conf = SFTConfig(
     output_dir=str(adapter_dir),
-    per_device_train_batch_size=1,
-    per_device_eval_batch_size=1,
-    gradient_accumulation_steps=4,
+    per_device_train_batch_size=8,
+    gradient_accumulation_steps=1,
+    gradient_checkpointing=False,
     learning_rate=lr,
     num_train_epochs=3,
     max_steps=-1,
@@ -123,5 +123,5 @@ tokenizer.save_pretrained(adapter_dir)
 del trainer, model
 gc.collect()
 torch.cuda.empty_cache()
-print(f"Train finished.")
+print("Train finished.")
 
