@@ -25,7 +25,7 @@ SEED = 67
 set_seed(SEED)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {DEVICE}")
-output_dir = Path("../../LoRa_adapters/document/")
+output_dir = Path("../../LoRa_adapters/correct_document/")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
@@ -54,11 +54,10 @@ def prepare_correct_data(sample):
             documents.append(title + "\n" + text)
     return documents
 
-
 texts = []
 
 for sample in data:
-    texts.extend(prepare_data(sample))
+    texts.extend(prepare_correct_data(sample))
 texts = list(dict.fromkeys(texts))
 train_data = Dataset.from_dict({
     "text": texts,
@@ -108,8 +107,8 @@ model = get_peft_model(model, lora_config)
 model.print_trainable_parameters()
 training_conf = SFTConfig(
     output_dir=str(adapter_dir),
-    per_device_train_batch_size=4,
-    gradient_accumulation_steps=2,
+    per_device_train_batch_size=8,
+    gradient_accumulation_steps=1   ,
     gradient_checkpointing=True,
     learning_rate=lr,
     num_train_epochs=3,

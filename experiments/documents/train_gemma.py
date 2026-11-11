@@ -25,7 +25,7 @@ SEED = 67
 set_seed(SEED)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {DEVICE}")
-output_dir = Path("../../LoRa_adapters/document/")
+output_dir = Path("../../LoRa_adapters/correct_document/")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
@@ -57,7 +57,7 @@ def prepare_correct_data(sample):
 texts = []
 
 for sample in data:
-    texts.extend(prepare_data(sample))
+    texts.extend(prepare_correct_data(sample))
 texts = list(dict.fromkeys(texts))
 train_data = Dataset.from_dict({
     "text": texts,
