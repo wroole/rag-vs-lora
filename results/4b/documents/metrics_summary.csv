@@ -1,0 +1,17 @@
+﻿model,context_mode,variant,use_rag,em,f1,unknown,answer_time_ms,peak_vram_mib
+qwen3.5-4b,correct,lora,True,54.4,66.32,10.6,323.87,3812.76
+gemma3-4b,correct,lora,True,48.3,61.45,7.6,190.03,3558.11
+gemma3-4b,correct,base,True,46.3,58.82,6.0,118.78,3395.11
+qwen3.5-4b,all,lora,True,46.7,58.67,13.1,334.73,3949.78
+qwen3.5-4b,correct,base,True,44.2,54.07,13.3,199.61,3562.94
+gemma3-4b,all,lora,True,41.7,53.34,10.9,191.89,3694.9
+gemma3-4b,all,base,True,40.5,51.54,9.1,155.12,3489.57
+qwen3.5-4b,all,base,True,38.1,46.47,22.4,233.79,3700.74
+gemma3-4b,all,lora,False,17.8,24.75,7.8,203.75,3298.71
+gemma3-4b,correct,lora,False,17.0,23.8,8.8,215.36,3298.71
+gemma3-4b,correct,base,False,14.6,19.97,10.6,97.79,3184.63
+gemma3-4b,all,base,False,14.6,19.97,10.6,99.99,3184.63
+qwen3.5-4b,all,lora,False,14.3,18.18,28.9,326.69,3542.67
+qwen3.5-4b,correct,lora,False,12.4,15.49,20.5,264.81,3542.67
+qwen3.5-4b,all,base,False,6.3,7.64,13.5,137.61,3294.23
+qwen3.5-4b,correct,base,False,6.3,7.64,13.5,134.99,3292.86
