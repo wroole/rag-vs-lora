@@ -42,6 +42,7 @@ quantization_config = BitsAndBytesConfig(
 )
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
+corpus_data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"train[:{n_samples}]")
 embed_model = "embeddinggemma:latest"
 client = Client(host=cfg.OLLAMA_HOST)
 top_k = 5
@@ -56,7 +57,7 @@ result_dir.mkdir(exist_ok=True, parents=True)
 
 
 texts = []
-for sample in data:
+for sample in corpus_data:
     texts.append(
         f"Question: {sample['question']}\n"
         f"Answer: {sample['answer']}"
@@ -213,3 +214,4 @@ for model_config in MODELS:
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
+
