@@ -23,7 +23,7 @@ name = cfg.QWEN["name"]
 r = 32
 lr = 1e-4
 n_samples = 1000
-data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"validation[:{n_samples}]",)
+data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"train[:{n_samples}]",)
 SEED = cfg.SEED
 set_seed(SEED)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
