@@ -10,8 +10,10 @@ import numpy as np
 from ollama import Client
 import torch, gc, csv
 from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, Qwen3_5ForConditionalGeneration
-import pandas as pd
 from peft import PeftModel
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
@@ -19,15 +21,15 @@ from peft import PeftModel
 
 MODELS = [
     {
-        "name": "gemma3-27b",
-        "model_id": "google/gemma-3-27b-it",
-        "adapter_dir": Path("LoRa_adapters/gemma3-27b"),
+        "name": cfg.GEMMA["name"],
+        "model_id": cfg.GEMMA["model_id"],
+        "adapter_dir": Path(f"../../LoRa_adapters/{cfg.GEMMA['name']}"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.5-27b",
-        "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("LoRa_adapters/qwen3.5-27b"),
+        "name": cfg.QWEN["name"],
+        "model_id": cfg.QWEN["model_id"],
+        "adapter_dir": Path(f"../../LoRa_adapters/{cfg.QWEN['name']}"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -40,12 +42,12 @@ quantization_config = BitsAndBytesConfig(
 n_samples = 100
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "nomic-embed-text:v1.5"
-client = Client(host="http://localhost:11435")
+client = Client(host=cfg.OLLAMA_HOST)
 top_k = 3
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results/27b/base")
+result_dir = Path(f"../../results/{cfg.MODEL_SIZE.lower()}/base")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
@@ -84,6 +86,7 @@ for i, sample in enumerate(data):
         }
     )
     print(f"{i + 1}/{n_samples} samples processed")
+
 
 
 # In[ ]:
@@ -215,4 +218,3 @@ for model_config in MODELS:
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
-

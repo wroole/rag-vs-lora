@@ -10,18 +10,23 @@ from pathlib import Path
 import pandas as pd
 import numpy as np
 from urllib.request import urlretrieve
-urlretrieve("https://raw.githubusercontent.com/hotpotqa/hotpot/master/hotpot_evaluate_v1.py", "experiments/data/hotpot_evaluate_v1.py")
+urlretrieve("https://raw.githubusercontent.com/hotpotqa/hotpot/master/hotpot_evaluate_v1.py", "hotpot_evaluate_v1.py")
 from hotpot_evaluate_v1 import normalize_answer, exact_match_score, f1_score
-import os
+import torch
+from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, Qwen3_5ForConditionalGeneration
+from peft import PeftModel
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
 
 
-client = Client(host=os.environ.get("OLLAMA_HOST", "http://localhost:11434"))
-models = ["gemma3:27b", "qwen3.8:27b"]
+client = Client(host=cfg.OLLAMA_HOST)
+models = [cfg.GEMMA["ollama"], cfg.QWEN["ollama"]]
 embed_model = "nomic-embed-text:v1.5"
-result_dir = Path("results/27b/data")
+result_dir = Path(f"../../results/{cfg.MODEL_SIZE.lower()}/data")
 result_dir.mkdir(parents=True, exist_ok=True)
 n_samples = 100
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"validation[:{n_samples}]")
@@ -120,7 +125,8 @@ pd.DataFrame(results).to_csv(
 )
 
 
-# In[55]:
+
+# In[ ]:
 
 
 results_df = pd.read_csv(result_dir/"answers.csv", keep_default_na=False)
@@ -173,19 +179,4 @@ summary["questions"] = results_df.groupby("model").size()
 
 summary = summary.reset_index()
 
-
-# In[54]:
-
-
-results_df.to_csv(
-    result_dir / "answers_with_metrics.csv",
-    index=False,
-    encoding="utf-8-sig"
-)
-
-summary.to_csv(
-    result_dir / "metrics_summary.csv",
-    index=False,
-    encoding="utf-8-sig"
-)
-
+summary

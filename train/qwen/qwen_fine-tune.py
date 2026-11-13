@@ -10,19 +10,22 @@ from transformers import AutoTokenizer, BitsAndBytesConfig, Qwen3_5ForConditiona
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 from trl import SFTTrainer, SFTConfig
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
 
 
-MODEL = "Qwen/Qwen3.5-27B"
+MODEL = cfg.QWEN["model_id"]
 n_samples = 100
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"train[:{n_samples}]")
-SEED = 67
+SEED = cfg.SEED
 set_seed(SEED)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {DEVICE}")
-output_dir = Path("LoRa_adapters")
+output_dir = Path("../../LoRa_adapters")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
@@ -122,7 +125,7 @@ model.print_trainable_parameters()
 
 
 training_conf = SFTConfig(
-    output_dir=str(output_dir / "qwen3.5-27b"),
+    output_dir=str(output_dir / cfg.QWEN["name"]),
     per_device_train_batch_size=1,
     per_device_eval_batch_size=1,
     gradient_accumulation_steps=4,
@@ -165,9 +168,7 @@ after_metrics = trainer.evaluate()
 # In[ ]:
 
 
-
-adapter_dir = output_dir / "qwen3.5-27b"
+adapter_dir = output_dir / cfg.QWEN["name"]
 
 model.save_pretrained(adapter_dir)
 tokenizer.save_pretrained(adapter_dir)
-

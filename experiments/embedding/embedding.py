@@ -10,6 +10,10 @@ from ollama import Client
 import csv
 from pathlib import Path
 
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
+
 
 # In[13]:
 
@@ -20,8 +24,8 @@ EMBED_MODELS = [
     'qwen3-embedding:0.6b'
 ]
 TOP_K = [2,3,5]
-n_samples = 1000
-client = Client(host="http://localhost:11434")
+n_samples = 10
+client = Client(host=cfg.OLLAMA_HOST)
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 result_dir = Path("../../results/embedding")
 result_dir.mkdir(parents=True, exist_ok=True)
@@ -127,4 +131,3 @@ for model in EMBED_MODELS:
         input="",
         keep_alive=0,
     )
-

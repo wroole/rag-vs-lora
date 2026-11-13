@@ -12,6 +12,9 @@ import torch, gc, csv
 from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, Qwen3_5ForConditionalGeneration
 from peft import PeftModel
 from time import perf_counter
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
@@ -19,16 +22,16 @@ from time import perf_counter
 
 MODELS = [
     {
-        "name": "gemma3-4b",
-        "model_id": "google/gemma-3-4b-it",
+        "name": cfg.GEMMA["name"],
+        "model_id": cfg.GEMMA["model_id"],
         "model_class": Gemma3ForConditionalGeneration,
-        "adapter_dir": Path("../../LoRa_adapters/qa/gemma3-4b"),
+        "adapter_dir": Path(f"../../LoRa_adapters/qa/{cfg.GEMMA['name']}"),
     },
     {
-        "name": "qwen3.5-4b",
-        "model_id": "Qwen/Qwen3.5-4B",
+        "name": cfg.QWEN["name"],
+        "model_id": cfg.QWEN["model_id"],
         "model_class": Qwen3_5ForConditionalGeneration,
-        "adapter_dir": Path("../../LoRa_adapters/qa/qwen3.5-4b"),
+        "adapter_dir": Path(f"../../LoRa_adapters/qa/{cfg.QWEN['name']}"),
     },
 ]
 quantization_config = BitsAndBytesConfig(
@@ -40,12 +43,12 @@ quantization_config = BitsAndBytesConfig(
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "embeddinggemma:latest"
-client = Client(host="http://localhost:11434")
+client = Client(host=cfg.OLLAMA_HOST)
 top_k = 5
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("../../results/4b/qa")
+result_dir = Path(f"../../results/{cfg.MODEL_SIZE.lower()}/qa")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
@@ -210,4 +213,3 @@ for model_config in MODELS:
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
-

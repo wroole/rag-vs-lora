@@ -10,22 +10,25 @@ from transformers import AutoTokenizer, BitsAndBytesConfig, Qwen3_5ForConditiona
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
 from trl import SFTTrainer, SFTConfig
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
 
 
-MODEL = "Qwen/Qwen3.5-4B"
-name = "qwen3.5-4b"
+MODEL = cfg.QWEN["model_id"]
+name = cfg.QWEN["name"]
 r = 32
 lr = 1e-4
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"validation[:{n_samples}]",)
-SEED = 67
+SEED = cfg.SEED
 set_seed(SEED)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {DEVICE}")
-output_dir = Path("../../LoRa_adapters/qa/")
+output_dir = Path("../../LoRa_adapters/qa")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
@@ -129,4 +132,3 @@ del trainer, model
 gc.collect()
 torch.cuda.empty_cache()
 print("Training finished.")
-

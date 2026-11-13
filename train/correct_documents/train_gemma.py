@@ -1,46 +1,39 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[ ]:
+# In[23]:
 
 
 import torch, gc
 from datasets import load_dataset, Dataset
-from transformers import AutoTokenizer, BitsAndBytesConfig, Qwen3_5ForConditionalGeneration, set_seed
-from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training
+from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, set_seed
+from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training, PeftModel
 from trl import SFTTrainer, SFTConfig
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
 
 
-MODEL = "Qwen/Qwen3.5-4B"
-name = "qwen3.5-4b"
-r = 32
+MODEL = cfg.GEMMA["model_id"]
+name = cfg.GEMMA["name"]
+r = 16
 lr = 1e-4
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"validation[:{n_samples}]",)
-SEED = 67
+SEED = cfg.SEED
 set_seed(SEED)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {DEVICE}")
-output_dir = Path("../../LoRa_adapters/correct_document/")
+output_dir = Path("../../LoRa_adapters/correct_document")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
 # In[ ]:
 
-
-def prepare_data(sample):
-    documents = []
-    for title, sentences in zip(
-        sample["context"]["title"],
-        sample["context"]["sentences"]
-    ):
-        text = " ".join(sentences).strip()
-        documents.append(title + "\n" + text)
-    return documents
 
 def prepare_correct_data(sample):
     supporting_titles = set(sample["supporting_facts"]["title"])
@@ -83,14 +76,14 @@ quantization_config = BitsAndBytesConfig(
 
 adapter_dir = output_dir / name
 set_seed(SEED)
-model = Qwen3_5ForConditionalGeneration.from_pretrained(
+model = Gemma3ForConditionalGeneration.from_pretrained(
     MODEL,
     quantization_config=quantization_config,
     dtype=torch.bfloat16,
     device_map="auto",
 )
 model.config.use_cache = False
-model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
+model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=False)
 lora_config = LoraConfig(
     r=r,
     lora_alpha=2 * r,
@@ -98,9 +91,8 @@ lora_config = LoraConfig(
     bias="none",
     task_type="CAUSAL_LM",
     target_modules=(
-        r".*language_model.*\.(q_proj|k_proj|v_proj|o_proj|"
-        r"in_proj_qkv|in_proj_z|in_proj_b|in_proj_a|out_proj|"
-        r"gate_proj|up_proj|down_proj)$"
+        r".*language_model.*\."
+        r"(q_proj|k_proj|v_proj|o_proj|gate_proj|up_proj|down_proj)$"
     ),
 )
 model = get_peft_model(model, lora_config)
@@ -108,8 +100,8 @@ model.print_trainable_parameters()
 training_conf = SFTConfig(
     output_dir=str(adapter_dir),
     per_device_train_batch_size=8,
-    gradient_accumulation_steps=1   ,
-    gradient_checkpointing=True,
+    gradient_accumulation_steps=1,
+    gradient_checkpointing=False,
     learning_rate=lr,
     num_train_epochs=3,
     max_steps=-1,
@@ -136,5 +128,4 @@ tokenizer.save_pretrained(adapter_dir)
 del trainer, model
 gc.collect()
 torch.cuda.empty_cache()
-print("Training finished.")
-
+print("Train finished.")

@@ -9,6 +9,9 @@ from datasets import load_dataset
 import torch, gc, csv, json
 from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, Qwen3_5ForConditionalGeneration
 from peft import PeftModel
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
@@ -16,15 +19,15 @@ from peft import PeftModel
 
 MODELS = [
     {
-        "name": "gemma3-4b",
-        "model_id": "google/gemma-3-4b-it",
-        "adapter_dir": Path("LoRa_adapters/exp/gemma3-4b"),
+        "name": cfg.GEMMA["name"],
+        "model_id": cfg.GEMMA["model_id"],
+        "adapter_dir": Path(f"../../LoRa_adapters/exp/{cfg.GEMMA['name']}"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.5-4b",
-        "model_id": "Qwen/Qwen3.5-4B",
-        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-4B"),
+        "name": cfg.QWEN["name"],
+        "model_id": cfg.QWEN["model_id"],
+        "adapter_dir": Path(f"../../LoRa_adapters/exp/{cfg.QWEN['name']}"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -46,7 +49,7 @@ data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_s
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results/4b/lora")
+result_dir = Path(f"../../results/{cfg.MODEL_SIZE.lower()}/lora")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
@@ -178,4 +181,3 @@ for model_config in MODELS:
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
-

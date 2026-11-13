@@ -10,22 +10,25 @@ from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditional
 from peft import LoraConfig, get_peft_model, prepare_model_for_kbit_training, PeftModel
 from trl import SFTTrainer, SFTConfig
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
 
 
-MODEL = "google/gemma-3-4b-it"
-name = "gemma3-4b"
+MODEL = cfg.GEMMA["model_id"]
+name = cfg.GEMMA["name"]
 r = 16
 lr = 1e-4
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", 'distractor', split=f"validation[:{n_samples}]",)
-SEED = 67
+SEED = cfg.SEED
 set_seed(SEED)
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 print(f"Using device: {DEVICE}")
-output_dir = Path("../../LoRa_adapters/correct_document/")
+output_dir = Path("../../LoRa_adapters/document")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
@@ -42,22 +45,10 @@ def prepare_data(sample):
         documents.append(title + "\n" + text)
     return documents
 
-def prepare_correct_data(sample):
-    supporting_titles = set(sample["supporting_facts"]["title"])
-    documents = []
-    for title, sentences in zip(
-        sample["context"]["title"],
-        sample["context"]["sentences"]
-    ):
-        if title in supporting_titles:
-            text = " ".join(sentences).strip()
-            documents.append(title + "\n" + text)
-    return documents
-
 texts = []
 
 for sample in data:
-    texts.extend(prepare_correct_data(sample))
+    texts.extend(prepare_data(sample))
 texts = list(dict.fromkeys(texts))
 train_data = Dataset.from_dict({
     "text": texts,
@@ -136,4 +127,3 @@ del trainer, model
 gc.collect()
 torch.cuda.empty_cache()
 print("Train finished.")
-

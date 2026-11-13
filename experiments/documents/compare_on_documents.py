@@ -12,6 +12,9 @@ import torch, gc, csv
 from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, Qwen3_5ForConditionalGeneration
 from peft import PeftModel
 from time import perf_counter
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
@@ -19,21 +22,19 @@ from time import perf_counter
 
 MODELS = [
     {
-        "name": "gemma3-4b",
-        "model_id": "google/gemma-3-4b-it",
+        "name": cfg.GEMMA["name"],
+        "model_id": cfg.GEMMA["model_id"],
         "model_class": Gemma3ForConditionalGeneration,
         "adapter_dirs": {
-            "all": Path("../../LoRa_adapters/document/gemma3-4b"),
-            "correct": Path("../../LoRa_adapters/correct_document/gemma3-4b"),
+            "all": Path(f"../../LoRa_adapters/document/{cfg.GEMMA['name']}"),
         },
     },
     {
-        "name": "qwen3.5-4b",
-        "model_id": "Qwen/Qwen3.5-4B",
+        "name": cfg.QWEN["name"],
+        "model_id": cfg.QWEN["model_id"],
         "model_class": Qwen3_5ForConditionalGeneration,
         "adapter_dirs": {
-            "all": Path("../../LoRa_adapters/document/qwen3.5-4b"),
-            "correct": Path("../../LoRa_adapters/correct_document/qwen3.5-4b"),
+            "all": Path(f"../../LoRa_adapters/document/{cfg.QWEN['name']}"),
         },
     },
 ]
@@ -46,12 +47,12 @@ quantization_config = BitsAndBytesConfig(
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "embeddinggemma:300m"
-client = Client(host="http://localhost:11434")
+client = Client(host=cfg.OLLAMA_HOST)
 top_k = 5
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("../../results/4b/documents")
+result_dir = Path(f"../../results/{cfg.MODEL_SIZE.lower()}/documents")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
@@ -60,19 +61,15 @@ result_dir.mkdir(exist_ok=True, parents=True)
 
 corpora = {
     "all": [],
-    "correct": [],
 }
 
 for sample in data:
-    correct_titles = set(sample["supporting_facts"]["title"])
     for title, sentences in zip(
         sample["context"]["title"],
         sample["context"]["sentences"],
     ):
         text = title + "\n" + " ".join(sentences).strip()
         corpora["all"].append(text)
-        if title in correct_titles:
-            corpora["correct"].append(text)
 
 for context_mode in corpora:
     corpora[context_mode] = list(dict.fromkeys(corpora[context_mode]))
@@ -257,4 +254,3 @@ for model_config in MODELS:
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
-

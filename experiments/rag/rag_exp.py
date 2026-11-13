@@ -12,6 +12,9 @@ import torch, gc, csv
 from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, Qwen3_5ForConditionalGeneration
 from peft import PeftModel
 import pandas as pd
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[4]:
@@ -19,9 +22,15 @@ import pandas as pd
 
 MODELS = [
     {
-        "name": "qwen3.5-27b",
-        "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("LoRa_adapters/exp/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
+        "name": cfg.GEMMA["name"],
+        "model_id": cfg.GEMMA["model_id"],
+        "adapter_dir": Path(f"../../LoRa_adapters/{cfg.GEMMA['name']}"),
+        "model_class": Gemma3ForConditionalGeneration,
+    },
+    {
+        "name": cfg.QWEN["name"],
+        "model_id": cfg.QWEN["model_id"],
+        "adapter_dir": Path(f"../../LoRa_adapters/{cfg.QWEN['name']}"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -34,12 +43,12 @@ quantization_config = BitsAndBytesConfig(
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "nomic-embed-text:v1.5"
-client = Client(host="http://localhost:11435")
-top_k = [3,5]
+client = Client(host=cfg.OLLAMA_HOST)
+top_k = [2,3,5]
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
 max_tokens = 256
-result_dir = Path("results/27b/rag")
+result_dir = Path(f"../../results/{cfg.MODEL_SIZE.lower()}/qa")
 result_dir.mkdir(exist_ok=True, parents=True)
 
 
@@ -199,11 +208,11 @@ def save_results_to_csv(results, output):
 output = result_dir / "answers.csv"
 for model_config in MODELS:
     model, tokenizer = load_model(model_config)
-    for use_lora in [True]:
+    for use_lora in [False, True]:
         if use_lora:
             model = PeftModel.from_pretrained(model, model_config["adapter_dir"], is_trainable=False)
             model.eval()
-        for rag_mode in [*top_k, "correct"]:
+        for rag_mode in ["without_rag", *top_k, "correct"]:
             use_rag = rag_mode != "without_rag"
             examples = prepared_data[rag_mode] if use_rag else prepared_data["correct"]
             for i, example in enumerate(examples):
@@ -236,4 +245,3 @@ for model_config in MODELS:
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
-

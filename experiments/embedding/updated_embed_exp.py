@@ -12,6 +12,9 @@ import torch, gc, csv
 from transformers import AutoTokenizer, BitsAndBytesConfig, Gemma3ForConditionalGeneration, Qwen3_5ForConditionalGeneration
 from peft import PeftModel
 from time import perf_counter
+import sys
+sys.path.insert(0, str(Path("../..").resolve()))
+import config as cfg
 
 
 # In[ ]:
@@ -19,27 +22,27 @@ from time import perf_counter
 
 MODELS = [
     {
-        "name": "gemma3-27b",
-        "model_id": "google/gemma-3-27b-it",
-        "adapter_dir": Path("../../LoRa_adapters/exp/gemma3-27b/r8_lr2e-4/checkpoint-200"),
+        "name": cfg.MODEL_SPECS["27B"]["gemma"]["name"],
+        "model_id": cfg.MODEL_SPECS["27B"]["gemma"]["model_id"],
+        "adapter_dir": Path("../../LoRa_adapters/gemma3-27b/r8_lr2e-4/checkpoint-200"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.5-27b",
-        "model_id": "Qwen/Qwen3.5-27B",
-        "adapter_dir": Path("../../LoRa_adapters/exp/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
+        "name": cfg.MODEL_SPECS["27B"]["qwen"]["name"],
+        "model_id": cfg.MODEL_SPECS["27B"]["qwen"]["model_id"],
+        "adapter_dir": Path("../../LoRa_adapters/qwen3.5-27B/r8_lr5e-5/checkpoint-600"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
     {
-        "name": "gemma3-4b",
-        "model_id": "google/gemma-3-4b-it",
-        "adapter_dir": Path("../../LoRa_adapters/exp/gemma3-4b/r8_lr1e-4/checkpoint-600"),
+        "name": cfg.MODEL_SPECS["4B"]["gemma"]["name"],
+        "model_id": cfg.MODEL_SPECS["4B"]["gemma"]["model_id"],
+        "adapter_dir": Path("../../LoRa_adapters/gemma3-4b/r8_lr1e-4/checkpoint-600"),
         "model_class": Gemma3ForConditionalGeneration,
     },
     {
-        "name": "qwen3.5-4b",
-        "model_id": "Qwen/Qwen3.5-4B",
-        "adapter_dir": Path("../../LoRa_adapters/exp/qwen3.5-4B/r32_lr1e-4/checkpoint-400"),
+        "name": cfg.MODEL_SPECS["4B"]["qwen"]["name"],
+        "model_id": cfg.MODEL_SPECS["4B"]["qwen"]["model_id"],
+        "adapter_dir": Path("../../LoRa_adapters/qwen3.5-4B/r32_lr1e-4/checkpoint-400"),
         "model_class": Qwen3_5ForConditionalGeneration,
     },
 ]
@@ -52,7 +55,7 @@ quantization_config = BitsAndBytesConfig(
 n_samples = 1000
 data = load_dataset("hotpotqa/hotpot_qa", "distractor", split=f"validation[:{n_samples}]")
 embed_model = "embeddinggemma:300m"
-client = Client(host="http://localhost:11434")
+client = Client(host=cfg.OLLAMA_HOST)
 top_k = [5]
 if not torch.cuda.is_available():
     raise RuntimeError("CUDA is not available")
@@ -243,4 +246,3 @@ for model_config in MODELS:
     del model, tokenizer
     gc.collect()
     torch.cuda.empty_cache()
-
