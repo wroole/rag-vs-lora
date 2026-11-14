@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # coding: utf-8
 
-# In[23]:
+# In[1]:
 
 
 import torch, gc
@@ -32,7 +32,7 @@ output_dir = Path("../../LoRa_adapters/correct_document")
 output_dir.mkdir(parents=True, exist_ok=True)
 
 
-# In[ ]:
+# In[3]:
 
 
 def prepare_correct_data(sample):
@@ -83,7 +83,7 @@ model = Gemma3ForConditionalGeneration.from_pretrained(
     device_map="auto",
 )
 model.config.use_cache = False
-model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=False)
+model = prepare_model_for_kbit_training(model, use_gradient_checkpointing=True)
 lora_config = LoraConfig(
     r=r,
     lora_alpha=2 * r,
@@ -101,7 +101,7 @@ training_conf = SFTConfig(
     output_dir=str(adapter_dir),
     per_device_train_batch_size=8,
     gradient_accumulation_steps=1,
-    gradient_checkpointing=False,
+    gradient_checkpointing=True,
     learning_rate=lr,
     num_train_epochs=3,
     max_steps=-1,
