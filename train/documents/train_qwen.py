@@ -98,7 +98,7 @@ model = get_peft_model(model, lora_config)
 model.print_trainable_parameters()
 training_conf = SFTConfig(
     output_dir=str(adapter_dir),
-    per_device_train_batch_size=8,
+    per_device_train_batch_size=16,
     gradient_accumulation_steps=1   ,
     gradient_checkpointing=True,
     learning_rate=lr,
