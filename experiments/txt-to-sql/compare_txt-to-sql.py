@@ -25,13 +25,13 @@ MODELS = [
         "name": cfg.GEMMA["name"],
         "model_id": cfg.GEMMA["model_id"],
         "model_class": Gemma3ForConditionalGeneration,
-        "adapter_dir": Path(f"../../LoRa_adapters/qa/{cfg.GEMMA['name']}"),
+        "adapter_dir": Path(f"../../LoRa_adapters/txt-to-sql/{cfg.GEMMA['name']}"),
     },
     {
         "name": cfg.QWEN["name"],
         "model_id": cfg.QWEN["model_id"],
         "model_class": Qwen3_5ForConditionalGeneration,
-        "adapter_dir": Path(f"../../LoRa_adapters/qa/{cfg.QWEN['name']}"),
+        "adapter_dir": Path(f"../../LoRa_adapters/txt-to-sql/{cfg.QWEN['name']}"),
     },
 ]
 quantization_config = BitsAndBytesConfig(
@@ -133,7 +133,7 @@ def build_prompt(question, db_id, selected_texts):
     )
 
 
-# In[19]:
+# In[ ]:
 
 
 def load_model(model_config):
@@ -150,7 +150,7 @@ def load_model(model_config):
     return model, tokenizer
 
 
-# In[20]:
+# In[ ]:
 
 
 @torch.inference_mode()
