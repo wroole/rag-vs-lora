@@ -22,6 +22,12 @@ import config as cfg
 
 MODELS = [
     {
+        "name": cfg.GEMMA["name"],
+        "model_id": cfg.GEMMA["model_id"],
+        "model_class": Gemma3ForConditionalGeneration,
+        "adapter_dir": Path(f"../../LoRa_adapters/txt-to-sql/{cfg.GEMMA['name']}"),
+    },
+    {
         "name": cfg.QWEN["name"],
         "model_id": cfg.QWEN["model_id"],
         "model_class": Qwen3_5ForConditionalGeneration,
