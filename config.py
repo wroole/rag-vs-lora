@@ -1,4 +1,4 @@
-MODEL_SIZE = "27B"
+MODEL_SIZE = "4B"
 MODEL_SPECS = {
     "4B": {
         "gemma": {
