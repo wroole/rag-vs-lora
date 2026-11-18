@@ -12,7 +12,7 @@ from collections import Counter
 from huggingface_hub import hf_hub_download
 
 
-# In[2]:
+# In[ ]:
 
 
 def sql_tokens(text):
@@ -29,6 +29,12 @@ def f1_score(prediction, correct_answer):
     precision = matches / len(pred_tokens)
     recall = matches / len(correct_tokens)
     return 2 * (precision * recall) / (precision + recall)
+def clean_sql(text):
+    text = text.strip()
+    match = re.fullmatch(r"```(?:sql|sqlite)?\s*\n(.*?)\n```", text, flags=re.IGNORECASE | re.DOTALL)
+    if match:
+        text = match.group(1).strip()
+    return re.sub(r"^SQL\s*:\s*", "", text, flags=re.IGNORECASE,).strip()
 def check_sql(query, db_id):
     db_path = hf_hub_download(repo_id="target-benchmark/spider-corpus", repo_type="dataset", filename=f"validation_database/{db_id}/{db_id}.sqlite")
     with closing(sqlite3.connect(Path(db_path).as_uri() + "?mode=ro", uri=True)) as conn:
@@ -44,28 +50,29 @@ def check_sql(query, db_id):
             return False
 
 
-# In[3]:
+# In[ ]:
 
 
 path = "../results/4b/txt-to-sql"
 df = pd.read_csv(f"{path}/answers.csv", keep_default_na=False)
 groups = ["model", "variant", "use_rag"]
+df["prediction_sql"] = df["prediction"].map(clean_sql)
 df["em"] = df.apply(
     lambda row: int(
-        exact_match_score(row["prediction"], row["correct_answer"])
+        exact_match_score(row["prediction_sql"], row["correct_answer"])
     ),
     axis=1,
 )
 
 df["f1"] = df.apply(
     lambda row: f1_score(
-        row["prediction"], row["correct_answer"]
+        row["prediction_sql"], row["correct_answer"]
     ),
     axis=1,
 )
 
 df["sql_valid"] = df.apply(
-    lambda row: check_sql(row["prediction"], row["db_id"]),
+    lambda row: check_sql(row["prediction_sql"], row["db_id"]),
     axis=1,
 )
 summary = (
@@ -86,7 +93,7 @@ summary
 
 
 summary.to_csv(
-    path + "/metrics_summary.csv",
+    path + "/metrics_summary_clean.csv",
     index=False,
     encoding="utf-8-sig",
 )
