@@ -202,11 +202,19 @@ output = result_dir / "answers.csv"
 for model_config in MODELS:
     model, tokenizer = load_model(model_config)
     for variant in ["base", "lora"]:
+        if model_config["name"] == "gemma3-27b":
+            continue
+        if variant == "base":
+            continue
         if variant == "lora":
             model = PeftModel.from_pretrained(model, model_config["adapter_dir"], is_trainable=False)
             model.eval()
         for use_rag in [False, True]:
+            if not use_rag:
+                continue
             for i, example in enumerate(prepared_data):
+                if i <= 860:
+                    continue
                 prompt = build_prompt(example["question"], example["db_id"], example["selected_texts"] if use_rag else None)
                 torch.cuda.synchronize()
                 torch.cuda.reset_peak_memory_stats()
