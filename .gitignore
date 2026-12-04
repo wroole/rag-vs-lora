@@ -6,3 +6,4 @@ llama.ccp/
 LoRa_adapters/
 TODO.md
 .nfs*
+data/translate_claude
