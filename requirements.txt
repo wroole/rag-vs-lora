@@ -10,3 +10,4 @@ peft
 trl
 bitsandbytes
 accelerate
+rapidfuzz

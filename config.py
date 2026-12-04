@@ -25,6 +25,11 @@ MODEL_SPECS = {
         },
     },
 }
+TRANSLATOR = "utter-project/EuroLLM-9B-Instruct-2512"
+LANGS = {
+    "ru": {"name": "Russian", "yes": "да", "no": "нет"},
+    "sk": {"name": "Slovak", "yes": "áno", "no": "nie"},
+}
 GEMMA = MODEL_SPECS[MODEL_SIZE]["gemma"]
 QWEN = MODEL_SPECS[MODEL_SIZE]["qwen"]
 SEED = 67
