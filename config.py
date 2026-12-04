@@ -1,4 +1,5 @@
-MODEL_SIZE = "27B"
+MODEL_SIZE = "4B"
+CURRENT_LANG = "en"
 MODEL_SPECS = {
     "4B": {
         "gemma": {
@@ -27,8 +28,9 @@ MODEL_SPECS = {
 }
 TRANSLATOR = "utter-project/EuroLLM-9B-Instruct-2512"
 LANGS = {
-    "ru": {"name": "Russian", "yes": "да", "no": "нет"},
-    "sk": {"name": "Slovak", "yes": "áno", "no": "nie"},
+    "en": {"name": "English", "yes": "yes", "no": "no"},
+    "ru": {"name": "Russian", "yes": "да",  "no": "нет"},
+    "sk": {"name": "Slovak",  "yes": "áno", "no": "nie"},
 }
 GEMMA = MODEL_SPECS[MODEL_SIZE]["gemma"]
 QWEN = MODEL_SPECS[MODEL_SIZE]["qwen"]
