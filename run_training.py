@@ -1,18 +1,22 @@
-import subprocess, sys
+import subprocess, sys, os
 from pathlib import Path
 import config as cfg
 
 ROOT = Path(__file__).resolve().parent
 TRAIN_DIR = ROOT / "train" / "language"
+LANGS = ["ru", "sk"]
 scripts = sorted(TRAIN_DIR.glob("*/train_*.py"))
-print(f"Lang: {cfg.CURRENT_LANG}, size: {cfg.MODEL_SIZE}, scripts: {len(scripts)}")
+print(f"Langs: {LANGS}, size: {cfg.MODEL_SIZE}, scripts: {len(scripts)}")
 
 failed = []
-for script in scripts:
-    task = f"{script.parent.name}/{script.name}"
-    result = subprocess.run([sys.executable, script.name], cwd=script.parent)
-    if result.returncode != 0:
-        failed.append(task)
+for lang in LANGS:
+    env = {**os.environ, "EXP_LANG": lang}
+    for script in scripts:
+        task = f"{lang}: {script.parent.name}/{script.name}"
+        print(f"\n=== {task} ===")
+        result = subprocess.run([sys.executable, script.name], cwd=script.parent, env=env)
+        if result.returncode != 0:
+            failed.append(task)
 
 print("\nAll trainings finished.")
 if failed:
