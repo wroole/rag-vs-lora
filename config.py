@@ -1,7 +1,5 @@
-import os
-# EXP_SIZE / EXP_LANG are set by train/language/run_training.py; in notebooks the defaults are used
-MODEL_SIZE = os.environ.get("EXP_SIZE", "4B")
-CURRENT_LANG = os.environ.get("EXP_LANG", "en")
+MODEL_SIZE = "4B"
+CURRENT_LANG = "en"
 MODEL_SPECS = {
     "4B": {
         "gemma": {
