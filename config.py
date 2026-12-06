@@ -39,6 +39,7 @@ PROMPTS = {
         "with_context": "Use only the context below. If the context does not contain enough information, return unknown.",
         "context": "Context",
         "question": "Question",
+        "answer": "Answer",
     },
     "ru": {
         "instruction": "Отвечай на русском языке. Дай только короткий ответ без объяснений. На вопросы да/нет отвечай только да или нет.",
@@ -46,6 +47,7 @@ PROMPTS = {
         "with_context": "Используй только контекст ниже. Если в контексте недостаточно информации, ответь неизвестно.",
         "context": "Контекст",
         "question": "Вопрос",
+        "answer": "Ответ",
     },
     "sk": {
         "instruction": "Odpovedz po slovensky. Uveď iba krátku odpoveď bez vysvetlenia. Na otázky áno/nie odpovedz iba áno alebo nie.",
@@ -53,6 +55,7 @@ PROMPTS = {
         "with_context": "Použi iba kontext nižšie. Ak kontext neobsahuje dostatok informácií, odpovedz neznáme.",
         "context": "Kontext",
         "question": "Otázka",
+        "answer": "Odpoveď",
     },
 }
 PROMPTS_SQL = {
