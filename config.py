@@ -4,7 +4,7 @@ ROOT = Path(__file__).resolve().parent
 PILOT = ROOT / "01_pilot"
 ENGLISH = ROOT / "02_english"
 MULTILINGUAL = ROOT / "03_multilingual"
-MODEL_SIZE = os.environ.get("EXP_SIZE", "4B")
+MODEL_SIZE = "27B"
 CURRENT_LANG = os.environ.get("EXP_LANG", "en")
 MODEL_SPECS = {
     "4B": {
