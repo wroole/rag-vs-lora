@@ -11,3 +11,4 @@ trl
 bitsandbytes
 accelerate
 rapidfuzz
+ipykernel
