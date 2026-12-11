@@ -1,4 +1,4 @@
-# Comparison of RAG and Fine-Tuning of Open-Weight Language Models Across Data Volumes
+# Comparison of RAG and Fine-Tuning of Open-Weight Language Models 
 
 This repository contains the experiments for my bachelor’s thesis. I tested how retrieval-augmented generation (RAG) and LoRA fine-tuning affect question answering on HotpotQA and SQL generation on Spider. I compared four settings: Base, Base + RAG, LoRA, and LoRA + RAG.
 
