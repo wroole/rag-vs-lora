@@ -46,6 +46,8 @@ Recall is the share of supporting documents that the search found, averaged acro
 | Supporting documents only | Russian | 91.45 | 83.5 |
 | Supporting documents only | Slovak | 90.50 | 81.4 |
 
+![Retrieval quality by language and corpus](results/chart/rag_quality.png)
+
 When the collection contained the exact question and its reference answer, the correct pair ranked first for 100% of questions in all three languages.
 
 In the full document collection, search found all supporting documents more often in Russian than in Slovak. The models still scored higher on Slovak answers in the response evaluation. This shows why I measured search quality and answer quality separately.
@@ -68,9 +70,9 @@ In the full document collection, search found all supporting documents more ofte
 | LoRA | 23.23 / 9.80 / 10.30 | 18.15 / 5.00 / 11.22 | 31.75 / 18.44 / 23.89 | 19.95 / 17.37 / 22.15 |
 | LoRA + RAG | 57.02 / 31.57 / 38.56 | 60.02 / 20.68 / 34.47 | 60.04 / 37.08 / 43.93 | 65.41 / 39.34 / 44.64 |
 
-**Results.** RAG improved F1 in all 24 matched comparisons. At `k=5`, retrieval found all supporting documents for 75.4% of English questions, 67.4% of Russian questions, and 62.3% of Slovak questions. With LoRA + RAG, Qwen3.5 27B scored 5.39 F1 points higher than 4B in English. Generation time rose from 311 to 479 ms, and peak GPU memory rose from 3,665 to 18,322 MiB. In Russian and Slovak, Gemma 3 4B scored higher than Qwen3.5 4B in the same setting.
+![Document retrieval F1 by model, setting, and language](results/chart/documents_chart.png)
 
-For Gemma 3 4B LoRA + RAG in Russian, including the English reference raised EM from 22.80% to 23.90% and F1 from 31.57 to 32.65.
+**Results.** RAG improved F1 in all 24 matched comparisons. At `k=5`, retrieval found all supporting documents for 75.4% of English questions, 67.4% of Russian questions, and 62.3% of Slovak questions. With LoRA + RAG, Qwen3.5 27B scored 5.39 F1 points higher than 4B in English. Generation time rose from 311 to 479 ms, and peak GPU memory rose from 3,665 to 18,322 MiB. In Russian and Slovak, Gemma 3 4B scored higher than Qwen3.5 4B in the same setting.
 
 <details>
 <summary>Detailed metrics</summary>
@@ -138,6 +140,8 @@ For Gemma 3 4B LoRA + RAG in Russian, including the English reference raised EM 
 | Base + RAG | 71.51 / 25.06 / 38.84 | 64.12 / 21.60 / 30.61 | 80.84 / 50.97 / 60.54 | 81.49 / 49.33 / 58.46 |
 | LoRA | 26.85 / 11.07 / 10.08 | 19.31 / 5.00 / 11.77 | 37.33 / 21.77 / 27.69 | 25.50 / 20.84 / 26.01 |
 | LoRA + RAG | 71.18 / 40.72 / 52.39 | 79.15 / 26.16 / 46.27 | 77.96 / 48.36 / 58.01 | 81.77 / 51.90 / 60.15 |
+
+![Supporting document retrieval F1 by model, setting, and language](results/chart/correct_documents_chart.png)
 
 **Results.** RAG improved F1 in all 24 matched comparisons. The average gain was 35.11 points for 4B and 37.97 for 27B. With Qwen3.5 LoRA + RAG in English, F1 rose from 79.15 at 4B to 81.77 at 27B. Generation time rose from 317 to 491 ms, and memory rose from 3,569 to 18,132 MiB. This control uses a filtered document collection and a different set of questions from the first experiment.
 
@@ -208,6 +212,8 @@ For Gemma 3 4B LoRA + RAG in Russian, including the English reference raised EM 
 | LoRA | 77.25 / 53.32 / 64.65 | 77.42 / 61.29 / 67.49 | 96.24 / 89.86 / 93.39 | 91.47 / 76.71 / 83.03 |
 | LoRA + RAG | 94.08 / 95.72 / 94.27 | 99.66 / 95.86 / 98.68 | 99.93 / 96.58 / 99.16 | 99.52 / 97.24 / 99.52 |
 
+![Known-answer F1 by model, setting, and language](results/chart/correct_qa_chart.png)
+
 **Results.** In the retrieval check, the exact question–answer pair ranked first for every question in all three languages. Gemma 3 4B Base + RAG still often answered `yes` to Russian questions that needed a specific answer. Its F1 was 20.82, compared with 97.09 for Gemma 3 27B in the same setting. With LoRA + RAG, the average gain from 4B to 27B was 2.28 F1 points. For Qwen3.5 in Russian, F1 rose from 95.86 to 97.24, generation time from 385 to 603 ms, and memory from 3,478 to 18,031 MiB.
 
 <details>
@@ -277,6 +283,8 @@ For Gemma 3 4B LoRA + RAG in Russian, including the English reference raised EM 
 | LoRA | 25.98 / 15.76 / 18.50 | 27.48 / 16.81 / 18.68 | 36.44 / 22.51 / 28.93 | 35.25 / 21.89 / 26.39 |
 | LoRA + RAG | 26.97 / 14.44 / 18.65 | 27.04 / 16.96 / 17.56 | 36.64 / 22.33 / 28.66 | 35.62 / 23.44 / 26.89 |
 
+![New-question F1 by model, setting, and language](results/chart/qa_chart.png)
+
 **Results.** LoRA improved F1 in all 24 matched comparisons. RAG helped in 10 of 24 comparisons. On average, it lowered F1 by 0.19 points for 4B and 2.27 for 27B. For base Qwen3.5 27B in English, RAG increased the share of `unknown` answers from 32.3% to 81.8%. For Slovak Gemma 3 with LoRA, moving from 4B to 27B raised F1 from 18.50 to 28.93. Generation time rose from 205 to 408 ms, and memory rose from 3,309 to 16,345 MiB.
 
 <details>
@@ -345,6 +353,8 @@ For Gemma 3 4B LoRA + RAG in Russian, including the English reference raised EM 
 | Base + RAG | 4.45 / 1.86 / 6.93 | 29.27 / 23.16 / 22.85 | 39.09 / 36.81 / 38.16 | 36.40 / 34.54 / 34.54 |
 | LoRA | 38.47 / 32.57 / 35.06 | 46.23 / 44.47 / 43.23 | 47.36 / 44.47 / 46.85 | 48.19 / 49.02 / 48.09 |
 | LoRA + RAG | 37.95 / 31.95 / 31.75 | 43.54 / 42.50 / 39.81 | 47.98 / 43.74 / 45.81 | 51.19 / 49.74 / 49.22 |
+
+![SQL exact match by model, setting, and language](results/chart/txt-to-sql_chart.png)
 
 **Results.** LoRA improved SQL exact match in all 24 matched comparisons. For Qwen3.5 with LoRA, RAG lowered exact match in all three languages at 4B. At 27B, it raised exact match by 3.00 points in English, 0.72 in Russian, and 1.14 in Slovak. In English, Qwen3.5 LoRA + RAG took 1.48 seconds and used 3,932 MiB at 4B, compared with 2.91 seconds and 18,843 MiB at 27B.
 
